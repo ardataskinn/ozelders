@@ -12,7 +12,7 @@ export default function About() {
             </h2>
             <div className="space-y-4 text-lg text-gray-700 leading-relaxed">
               <p>
-                Merhaba ben Orta Doğu Teknik Üniversitesi bilgisayar mühendisliği 2.sınıf öğrencisiyim. 
+                Merhaba ben Orta Doğu Teknik Üniversitesi bilgisayar mühendisliği 3.sınıf öğrencisiyim. 
                 Eğitimin öğretim kısmı ile uzun süredir alakalıyım kendimi bildim bileli öğrendiklerimi 
                 çevremdeki insanlara aktarmayı ve paylaşmayı severim bunu yaparken ne kadar karmaşık 
                 olursa olsun basit ve pratik hale getirip karşımdakine öğretmenin yollarını bulmaya çalışırım.
