@@ -43,6 +43,14 @@ export default function Projects() {
       image: assetPath('/mentoring.png'),
       showButton: false,
     },
+    {
+      title: 'Arda Taşkın Akademi',
+      description: 'Öğrencilerin sınav hazırlık ve öğrenme süreçlerini çok daha verimli, planlı ve interaktif hale getirmek için geliştirdiğim kapsamlı dijital eğitim platformu projem. İçerisinde konu anlatımları, özel sorular, çalışma takibi ve rehberlik araçlarını bir arada sunacak olan bu platformun yakında demo sürümü yayında olacak!',
+      tags: ['Eğitim Platformu', 'Akademi', 'Yakında'],
+      icon: '❓',
+      image: '',
+      showButton: false,
+    },
   ]
 
   return (
