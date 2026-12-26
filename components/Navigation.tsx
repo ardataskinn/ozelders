@@ -110,11 +110,21 @@ export default function Navigation() {
                 className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
                   activeSection === 'services'
                     ? 'text-primary-600 bg-white shadow-sm'
+                    : isScrolled
+                    ? 'text-gray-700 hover:text-primary-600'
                     : 'text-white/90 hover:text-white'
                 }`}
               >
                 Hizmetlerim
               </button>
+              <a
+                href="https://odtubilgisayarkocluk.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-3.5 py-2 rounded-md text-sm font-semibold bg-amber-400 text-slate-900 hover:bg-amber-300 transition-colors shadow-sm"
+              >
+                Koçluk ↗
+              </a>
               <button
                 onClick={() => scrollToSection('contact')}
                 className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${

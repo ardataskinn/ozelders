@@ -23,9 +23,32 @@ export default function Home() {
           <span className="tracking-wide">
             © {new Date().getFullYear()} <span className="font-semibold text-primary-200">Arda Taşkın</span>. Tüm hakları saklıdır.
           </span>
-          <span className="text-slate-400">
-            Öğretmen & Eğitim Koçu • LGS & YKS Koçluğu
-          </span>
+          <div className="flex flex-wrap items-center justify-center gap-4 text-slate-300">
+            <a
+              href="https://odtubilgisayarkocluk.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-amber-300 font-semibold transition-colors"
+            >
+              Koçluk (odtubilgisayarkocluk.org)
+            </a>
+            <a
+              href="https://odtubilgisayarkocluk.org/yks-kocluk.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-amber-300 transition-colors"
+            >
+              YKS Koçluğu
+            </a>
+            <a
+              href="https://odtubilgisayarkocluk.org/lgs-kocluk.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-amber-300 transition-colors"
+            >
+              LGS Koçluğu
+            </a>
+          </div>
         </div>
       </footer>
     </div>

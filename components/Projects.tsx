@@ -42,6 +42,10 @@ export default function Projects() {
       icon: '🤝',
       image: assetPath('/mentoring.png'),
       showButton: false,
+      showButtons: true,
+      buttons: [
+        { text: 'Koçluk Sayfası →', color: 'primary', link: 'https://odtubilgisayarkocluk.org/' },
+      ],
     },
     {
       title: 'Arda Taşkın Akademi',
@@ -124,21 +128,26 @@ export default function Projects() {
                   )}
                   {project.showButtons && project.buttons && (
                     <div className="mb-3 flex flex-wrap gap-3">
-                      {project.buttons.map((button, btnIndex) => (
-                        <a
-                          key={btnIndex}
-                          href={button.link}
-                          className={`px-6 py-2 rounded-lg font-semibold transition-colors ${
-                            button.color === 'primary'
-                              ? 'bg-primary-600 text-white hover:bg-primary-700'
-                              : button.color === 'red'
-                              ? 'bg-red-600 text-white hover:bg-red-700'
-                              : 'bg-gray-600 text-white hover:bg-gray-700'
-                          }`}
-                        >
-                          {button.text}
-                        </a>
-                      ))}
+                      {project.buttons.map((button, btnIndex) => {
+                        const isExternal = button.link.startsWith('http')
+                        return (
+                          <a
+                            key={btnIndex}
+                            href={button.link}
+                            target={isExternal ? '_blank' : undefined}
+                            rel={isExternal ? 'noopener noreferrer' : undefined}
+                            className={`px-6 py-2 rounded-lg font-semibold transition-colors ${
+                              button.color === 'primary'
+                                ? 'bg-primary-600 text-white hover:bg-primary-700'
+                                : button.color === 'red'
+                                ? 'bg-red-600 text-white hover:bg-red-700'
+                                : 'bg-gray-600 text-white hover:bg-gray-700'
+                            }`}
+                          >
+                            {button.text}
+                          </a>
+                        )
+                      })}
                     </div>
                   )}
                 </div>

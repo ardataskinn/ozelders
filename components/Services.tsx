@@ -18,6 +18,8 @@ export default function Services() {
       cardClass: 'from-blue-50 to-blue-200 border-blue-300 hover:shadow-blue-200/50 hover:scale-[1.02]',
       btnClass: 'bg-blue-600 hover:bg-blue-700 text-white',
       checkClass: 'text-blue-600',
+      href: 'https://wa.me/905528276002?text=Merhaba%20Arda%20Hocam%2C%20LGS%20%C3%B6zel%20ders%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.',
+      btnText: 'Detaylı Bilgi',
     },
     {
       title: 'Ortaokul Özel Ders',
@@ -34,6 +36,8 @@ export default function Services() {
       cardClass: 'from-emerald-50 to-emerald-200 border-emerald-300 hover:shadow-emerald-200/50 hover:-translate-y-1',
       btnClass: 'bg-emerald-600 hover:bg-emerald-700 text-white',
       checkClass: 'text-emerald-600',
+      href: 'https://wa.me/905528276002?text=Merhaba%20Arda%20Hocam%2C%20ortaokul%20%C3%B6zel%20ders%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.',
+      btnText: 'Detaylı Bilgi',
     },
     {
       title: 'LGS Koçluk',
@@ -50,6 +54,8 @@ export default function Services() {
       cardClass: 'from-violet-50 to-violet-200 border-violet-300 hover:shadow-violet-200/50 hover:rotate-1',
       btnClass: 'bg-violet-600 hover:bg-violet-700 text-white',
       checkClass: 'text-violet-600',
+      href: 'https://odtubilgisayarkocluk.org/lgs-kocluk.html',
+      btnText: 'LGS Koçluğu →',
     },
     {
       title: 'YKS Koçluk',
@@ -67,6 +73,8 @@ export default function Services() {
       cardClass: 'from-amber-50 to-amber-200 border-amber-300 hover:shadow-amber-200/50 hover:translate-x-1',
       btnClass: 'bg-amber-600 hover:bg-amber-700 text-white',
       checkClass: 'text-amber-600',
+      href: 'https://odtubilgisayarkocluk.org/yks-kocluk.html',
+      btnText: 'YKS Koçluğu →',
     },
   ]
 
@@ -91,7 +99,16 @@ export default function Services() {
               >
                 iletişime geçin
               </a>
-              {' '}planlayalım 😊
+              {' '}planlayalım 😊 — Koçluk sistemim için{' '}
+              <a
+                href="https://odtubilgisayarkocluk.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-primary-600 hover:text-primary-700 underline underline-offset-2"
+              >
+                Koçluk
+              </a>
+              {' '}sayfamı inceleyebilirsiniz.
             </p>
           </div>
         </div>
@@ -100,28 +117,33 @@ export default function Services() {
           {services.map((service, index) => (
             <div
               key={index}
-              className={`bg-gradient-to-br ${service.cardClass} rounded-2xl shadow-xl p-6 border-2 transition-all duration-300`}
+              className={`bg-gradient-to-br ${service.cardClass} rounded-2xl shadow-xl p-6 border-2 transition-all duration-300 flex flex-col justify-between`}
             >
-              <div className="text-4xl mb-3">{service.icon}</div>
-              <h3 className="text-xl font-bold text-gray-900 mb-2">
-                {service.title}
-              </h3>
-              <p className="text-gray-700 text-sm mb-4 leading-relaxed">
-                {service.description}
-              </p>
-              <ul className="space-y-1.5">
-                {service.features.map((feature, featureIndex) => (
-                  <li key={featureIndex} className="flex items-center gap-2 text-sm">
-                    <span className={service.checkClass}>✓</span>
-                    <span className="text-gray-700">{feature}</span>
-                  </li>
-                ))}
-              </ul>
-              <button
-                className={`mt-4 w-full py-2.5 rounded-lg font-semibold text-sm transition-all ${service.btnClass}`}
+              <div>
+                <div className="text-4xl mb-3">{service.icon}</div>
+                <h3 className="text-xl font-bold text-gray-900 mb-2">
+                  {service.title}
+                </h3>
+                <p className="text-gray-700 text-sm mb-4 leading-relaxed">
+                  {service.description}
+                </p>
+                <ul className="space-y-1.5">
+                  {service.features.map((feature, featureIndex) => (
+                    <li key={featureIndex} className="flex items-center gap-2 text-sm">
+                      <span className={service.checkClass}>✓</span>
+                      <span className="text-gray-700">{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <a
+                href={service.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`mt-4 block text-center w-full py-2.5 rounded-lg font-semibold text-sm transition-all ${service.btnClass}`}
               >
-                Detaylı Bilgi
-              </button>
+                {service.btnText}
+              </a>
             </div>
           ))}
         </div>
