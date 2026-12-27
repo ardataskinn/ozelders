@@ -9,7 +9,7 @@ const SUBJECT_CHIPS = [
 
 export default function Hero() {
   const trialUrl = buildWhatsAppUrl(
-    'Merhaba Arda Hocam, indirimli ilk tanışma dersi hakkında bilgi almak istiyorum.'
+    'Merhaba Arda Hocam, 500 TL ilk tanışma ve seviye tespit dersi hakkında bilgi almak istiyorum.'
   )
 
   return (
@@ -75,7 +75,7 @@ export default function Hero() {
           ODTÜ Bilgisayar Mühendisliği derece öğrencisinden özel ders.
         </p>
 
-        {/* Compact subject chips from v4 */}
+        {/* Lesson focus chips */}
         <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
           {SUBJECT_CHIPS.map((chip) => (
             <span
@@ -102,22 +102,9 @@ export default function Hero() {
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border-2 border-orange-200 bg-orange-50/90 px-8 py-4 text-base sm:text-lg font-extrabold text-orange-900 shadow-[0_4px_0_#fed7aa] hover:bg-orange-100/80 active:translate-y-0.5 active:shadow-none transition-all"
           >
-            <span>İlk Ders (%50 İndirimli)</span>
+            <span>İlk Ders · 500 ₺</span>
             <span aria-hidden="true">→</span>
           </a>
-        </div>
-
-        {/* Clean single-line summary */}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm sm:text-[15px] font-bold text-slate-500">
-          <span className="inline-flex items-center gap-1.5">
-            <span className="text-teal-600">✓</span> Online &amp; Ankara Yüz Yüze
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            <span className="text-teal-600">✓</span> Şeffaf ücretler
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            <span className="text-teal-600">✓</span> İlk derste devam zorunluluğu yok
-          </span>
         </div>
       </div>
     </section>

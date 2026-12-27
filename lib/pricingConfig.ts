@@ -11,10 +11,10 @@ export function buildWhatsAppUrl(message: string): string {
 }
 
 export const FIRST_LESSON_CAMPAIGN = {
-  badge: 'İlk Derse Özel',
+  badge: 'İlk Ders',
   title: 'Tanışma & Seviye Tespit Dersi',
   subtitle:
-    'Önce tek ders yapalım, anlatımımı görün. Beğenmezseniz devam zorunluluğu yok.',
+    'Önce bir ders yapıp seviyeyi ve ders işleyişimizi görelim. Devam etme zorunluluğu yok.',
   duration: '50 dk',
   highlights: ['Seviye tespiti', 'Çalışma önerisi', 'Veli geri bildirimi'],
   pricing: {
@@ -55,31 +55,31 @@ export const LESSON_PACKAGES: LessonPackage[] = [
   {
     id: 'single',
     name: 'Tek Ders',
-    tagline: 'Yazılı öncesi prova veya tek konu desteği.',
+    tagline: 'Tek bir konu veya yazılı öncesi hazırlık için.',
     lessonCountLabel: '1 Ders',
     durationPerLesson: '50 dk',
     pricing: {
       online: {
         total: '1.000 ₺',
-        perLesson: 'Taahhütsüz tek ders',
+        perLesson: 'Tek seferlik ders',
       },
       inPerson: {
         total: '1.000 ₺',
-        perLesson: 'Ankara ulaşım dahil',
+        perLesson: 'Ankara içi ulaşım dahil',
       },
     },
     features: [
-      'Konu anlatımı veya soru çözümü',
-      'Yazılı öncesi hızlı tekrar',
-      'PDF ders notu paylaşımı',
+      'Konu anlatımı / soru çözümü',
+      'Ders notları PDF olarak paylaşılır',
+      'Devam zorunluluğu yok',
     ],
-    ctaText: 'Tek Ders Planla',
+    ctaText: 'Tek Ders İçin Yaz',
   },
   {
     id: 'monthly-4',
     name: 'Aylık 4 Ders',
-    tagline: 'Haftada 1 düzenli dersle sağlam temel.',
-    badge: 'En Çok Seçilen',
+    tagline: 'Haftada 1 gün düzenli ilerlemek isteyenler için.',
+    badge: 'En Çok Tercih Edilen',
     highlighted: true,
     lessonCountLabel: 'Haftada 1 · 4 Ders',
     durationPerLesson: '50 dk',
@@ -96,18 +96,18 @@ export const LESSON_PACKAGES: LessonPackage[] = [
       },
     },
     features: [
-      'Haftalık birebir ders (LGS / Ortaokul)',
-      'Kişiye özel ödev ve tekrar planı',
-      'Deneme & yazılı analizi',
-      'Ders dışı WhatsApp soru desteği',
+      'Haftada 1 birebir ders (50 dk)',
+      'Ödev ve konu takibi',
+      'Yazılı ve deneme kontrolü',
+      'Ders dışı soru desteği',
     ],
-    ctaText: 'Bu Paketle Başla',
+    ctaText: '4 Derslik Paket İçin Yaz',
   },
   {
     id: 'intensive-8',
     name: 'Aylık 8 Ders',
-    tagline: 'Haftada 2 dersle hızlı net artışı.',
-    badge: 'Yoğun Tempo',
+    tagline: 'Eksiklerini hızla kapatmak veya LGS\'ye yakın hızlanmak için.',
+    badge: 'Haftada 2 Ders',
     lessonCountLabel: 'Haftada 2 · 8 Ders',
     durationPerLesson: '50 dk',
     pricing: {
@@ -123,30 +123,12 @@ export const LESSON_PACKAGES: LessonPackage[] = [
       },
     },
     features: [
-      'Haftada 2 yoğun konu + soru pratiği',
-      'Nokta atışı hata & deneme analizi',
-      'Sınav stratejisi ve hız kazanımı',
-      'Öncelikli gün ve saat seçimi',
+      'Haftada 2 birebir ders (50 dk)',
+      'Düzenli ödev ve deneme takibi',
+      'Eksik konulara öncelikli plan',
+      'Ders dışı soru desteği',
     ],
-    ctaText: 'Yoğun Paketi Seç',
-  },
-]
-
-export const PROCESS_STEPS = [
-  {
-    step: '1',
-    title: 'Kısa mesaj',
-    description: 'Sınıfı ve uygun günleri WhatsApp\'tan 2 dakikada konuşalım.',
-  },
-  {
-    step: '2',
-    title: 'Tanışma dersi',
-    description: 'İndirimli ilk derste seviyeyi ve uyumumuzu görelim.',
-  },
-  {
-    step: '3',
-    title: 'Düzenli takip',
-    description: 'Memnun kalırsanız haftalık programa geçelim.',
+    ctaText: '8 Derslik Paket İçin Yaz',
   },
 ]
 
