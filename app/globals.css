@@ -13,6 +13,14 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Delicate math-notebook square grid (from v8, tuned softly for teal palette) */
+.bg-math-grid {
+  background-image:
+    linear-gradient(to right, rgba(13, 148, 136, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(13, 148, 136, 0.065) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
 @keyframes floatSlow {
   0%,
   100% {

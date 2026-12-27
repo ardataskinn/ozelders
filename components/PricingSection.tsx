@@ -22,13 +22,23 @@ export default function PricingSection() {
   return (
     <section
       id="pricing"
-      className="py-16 sm:py-20 px-5 sm:px-8 bg-[#F4FAF8] border-y-2 border-teal-100/80 scroll-mt-20"
+      className="relative py-16 sm:py-20 px-5 sm:px-8 bg-[#F4FAF8] bg-math-grid border-y-2 border-teal-100/80 scroll-mt-20 overflow-hidden"
     >
-      <div className="max-w-6xl mx-auto">
+      {/* Soft ambient glass clouds */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-12 -left-16 h-72 w-72 rounded-full bg-teal-100/60 blur-3xl"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-12 -right-16 h-80 w-80 rounded-full bg-amber-100/55 blur-3xl"
+      />
+
+      <div className="relative max-w-6xl mx-auto">
         {/* Clean compact header + Toggle */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-9">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
-            <span className="inline-block rounded-full bg-teal-100 text-teal-800 px-3.5 py-1 text-xs sm:text-sm font-extrabold mb-2.5">
+            <span className="inline-block rounded-full bg-white/90 border border-teal-200/80 text-teal-800 px-3.5 py-1 text-xs sm:text-sm font-extrabold mb-2.5">
               Şeffaf Ücretler
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-semibold text-slate-900">
@@ -40,7 +50,7 @@ export default function PricingSection() {
             <div
               role="group"
               aria-label="Ders formatı seçimi"
-              className="inline-flex rounded-full border-2 border-teal-100 bg-white p-1.5 shadow-[0_6px_20px_rgba(13,148,136,0.08)]"
+              className="inline-flex rounded-full border-2 border-teal-100 bg-white/95 backdrop-blur-sm p-1.5 shadow-[0_6px_20px_rgba(13,148,136,0.08)]"
             >
               <button
                 type="button"
@@ -80,20 +90,20 @@ export default function PricingSection() {
           </div>
         </div>
 
-        {/* Warm Tangerine/Apricot First-Lesson Campaign Card */}
-        <div className="relative mb-9 rounded-[30px] border-2 border-orange-200 bg-gradient-to-br from-[#FFF8F1] via-white to-[#FFFBEB] p-6 sm:p-8 shadow-[0_12px_34px_rgba(249,115,22,0.10)]">
-          <div className="hidden sm:inline-flex items-center rounded-full bg-orange-500 text-white px-4 py-1 text-xs font-extrabold tracking-wide shadow-md rotate-[2.5deg] absolute -top-3.5 right-8">
-            {campaignPrice.discountLabel.toUpperCase()}
-          </div>
-
-          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-            <div>
-              <div className="flex flex-wrap items-center gap-2 mb-2.5">
-                <span className="rounded-full bg-amber-300 text-slate-900 px-3 py-0.5 text-xs sm:text-sm font-extrabold">
-                  {FIRST_LESSON_CAMPAIGN.badge}
+        {/* Perforated Tanışma Kuponu (from v8) in bright Warm Tangerine + Teal palette */}
+        <div className="relative mb-12 rounded-[30px] border-2 border-orange-200/90 bg-white/90 backdrop-blur-xl shadow-[0_14px_38px_rgba(249,115,22,0.10)]">
+          <div className="grid lg:grid-cols-12 relative">
+            {/* Left body */}
+            <div className="lg:col-span-8 p-6 sm:p-8 lg:pr-10">
+              <div className="flex flex-wrap items-center gap-2.5 mb-2.5">
+                <span className="rounded-full bg-amber-300 text-slate-900 px-3.5 py-0.5 text-xs sm:text-sm font-extrabold">
+                  ✦ {FIRST_LESSON_CAMPAIGN.badge}
                 </span>
                 <span className="text-sm font-bold text-slate-500">
                   {modeLabel} · {FIRST_LESSON_CAMPAIGN.duration}
+                </span>
+                <span className="text-xs sm:text-sm font-extrabold text-orange-600">
+                  · {campaignPrice.discountLabel}
                 </span>
               </div>
 
@@ -117,29 +127,70 @@ export default function PricingSection() {
               </div>
             </div>
 
-            <div className="flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-end justify-between gap-3.5 pt-4 lg:pt-0 border-t-2 lg:border-t-0 border-orange-200/60 flex-shrink-0">
-              <div className="flex items-baseline gap-2.5">
+            {/* Right perforated coupon stub with circular notches & hand-drawn circle */}
+            <div className="relative lg:col-span-4 border-t-2 lg:border-t-0 lg:border-l-2 border-dashed border-orange-200 bg-gradient-to-br from-[#FFF8F1] to-[#FFFBEB] rounded-b-[28px] lg:rounded-b-none lg:rounded-r-[28px] p-6 sm:p-8 flex flex-col justify-center items-start lg:items-center">
+              {/* Desktop top & bottom notches */}
+              <span
+                aria-hidden="true"
+                className="hidden lg:block absolute -top-3.5 -left-3.5 h-6 w-6 rounded-full bg-[#F4FAF8] border-b-2 border-orange-200"
+              />
+              <span
+                aria-hidden="true"
+                className="hidden lg:block absolute -bottom-3.5 -left-3.5 h-6 w-6 rounded-full bg-[#F4FAF8] border-t-2 border-orange-200"
+              />
+              {/* Mobile left & right notches */}
+              <span
+                aria-hidden="true"
+                className="lg:hidden absolute -top-3.5 -left-3.5 h-6 w-6 rounded-full bg-[#F4FAF8] border-r-2 border-orange-200"
+              />
+              <span
+                aria-hidden="true"
+                className="lg:hidden absolute -top-3.5 -right-3.5 h-6 w-6 rounded-full bg-[#F4FAF8] border-l-2 border-orange-200"
+              />
+
+              <span className="text-[11px] font-extrabold uppercase tracking-[0.16em] text-orange-700/80 mb-2">
+                Tanışma Kuponu
+              </span>
+
+              <div className="flex items-center gap-3">
                 <span className="text-lg font-bold text-slate-400 line-through">
                   {campaignPrice.originalPrice}
                 </span>
-                <span className="font-display text-4xl sm:text-5xl font-semibold text-slate-900">
-                  {campaignPrice.price}
-                </span>
+                <div className="relative inline-flex items-center justify-center px-3.5 py-1.5">
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 150 68"
+                    fill="none"
+                    className="pointer-events-none absolute inset-0 h-full w-full text-amber-400"
+                    preserveAspectRatio="none"
+                  >
+                    <path
+                      d="M16 14C46 2 118 3 137 19C152 32 140 54 108 61C72 68 18 63 8 44C1 30 14 14 36 10"
+                      stroke="currentColor"
+                      strokeWidth="2.8"
+                      strokeLinecap="round"
+                    />
+                  </svg>
+                  <span className="relative font-display text-4xl font-semibold text-slate-900">
+                    {campaignPrice.price}
+                  </span>
+                </div>
               </div>
+
               <a
                 href={campaignWhatsAppUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-7 py-3.5 text-base font-extrabold text-white shadow-[0_4px_0_#c2410c] hover:bg-orange-400 active:translate-y-0.5 active:shadow-none transition-all"
+                className="mt-5 w-full inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-6 py-3.5 text-base font-extrabold text-white shadow-[0_4px_0_#c2410c] hover:bg-orange-400 active:translate-y-0.5 active:shadow-none transition-all"
               >
-                <span>İlk Dersi Planla</span>
+                <span>Kuponla İlk Dersi Al</span>
                 <span aria-hidden="true">→</span>
               </a>
             </div>
           </div>
         </div>
 
-        {/* 3 Crisp, Ultra-Scannable Package Cards */}
+        {/* 3 Crisp Package Cards + Hand-drawn arrow on "En Çok Seçilen" */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {LESSON_PACKAGES.map((pkg, idx) => {
             const p = pkg.pricing[mode]
@@ -154,12 +205,29 @@ export default function PricingSection() {
                 className={`relative flex flex-col justify-between rounded-[30px] p-7 sm:p-8 transition-all duration-200 hover:-translate-y-1.5 ${
                   isHighlighted
                     ? 'bg-gradient-to-br from-teal-600 via-teal-600 to-emerald-700 text-white border-2 border-teal-500 shadow-[0_22px_50px_rgba(13,148,136,0.26)]'
-                    : 'bg-white text-slate-900 border-2 border-slate-200/80 shadow-[0_6px_20px_rgba(15,23,42,0.03)] hover:border-teal-200'
+                    : 'bg-white/90 backdrop-blur-md text-slate-900 border-2 border-slate-200/80 shadow-[0_6px_20px_rgba(15,23,42,0.03)] hover:border-teal-200 hover:bg-white'
                 }`}
               >
+                {/* Hand-drawn arrow + warm badge pointing to featured package */}
                 {isHighlighted && pkg.badge && (
-                  <div className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-amber-300 text-slate-900 px-4 py-1 text-xs font-extrabold shadow-md border-2 border-white">
-                    ★ {pkg.badge}
+                  <div className="absolute -top-9 right-5 flex items-end gap-1 pointer-events-none select-none">
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 42 32"
+                      fill="none"
+                      className="h-7 w-9 text-teal-600 translate-y-1"
+                    >
+                      <path
+                        d="M36 5C23 4 12 11 9 25M9 25L4 19M9 25L15 21"
+                        stroke="currentColor"
+                        strokeWidth="2.2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
+                    <span className="rounded-full bg-amber-300 text-slate-900 px-3.5 py-0.5 text-xs font-extrabold shadow-sm -translate-y-1">
+                      ★ {pkg.badge}
+                    </span>
                   </div>
                 )}
 
@@ -267,8 +335,7 @@ export default function PricingSection() {
 
         {/* Compact Coaching + 3-Step Strip */}
         <div className="mt-8 grid lg:grid-cols-12 gap-5">
-          {/* Coaching Card */}
-          <div className="lg:col-span-5 rounded-[28px] border-2 border-orange-200/70 bg-white p-6 sm:p-7 flex flex-col justify-between">
+          <div className="lg:col-span-5 rounded-[28px] border-2 border-orange-200/70 bg-white/90 backdrop-blur-md p-6 sm:p-7 flex flex-col justify-between">
             <div>
               <span className="inline-block rounded-full bg-orange-100 text-orange-800 px-3 py-1 text-xs font-extrabold mb-2.5">
                 Sınav Koçluğu · odtubilgisayarkocluk.org
@@ -300,8 +367,7 @@ export default function PricingSection() {
             </div>
           </div>
 
-          {/* Sleek horizontal 3-Step Box + 1-line location */}
-          <div className="lg:col-span-7 rounded-[28px] border-2 border-teal-100 bg-white p-6 sm:p-7 flex flex-col justify-between">
+          <div className="lg:col-span-7 rounded-[28px] border-2 border-teal-100 bg-white/90 backdrop-blur-md p-6 sm:p-7 flex flex-col justify-between">
             <div>
               <span className="inline-block rounded-full bg-teal-50 text-teal-800 px-3 py-1 text-xs font-extrabold mb-4">
                 Nasıl Başlıyoruz?
