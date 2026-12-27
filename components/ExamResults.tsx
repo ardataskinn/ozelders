@@ -35,7 +35,10 @@ export default function ExamResults() {
   ]
 
   return (
-    <section id="results" className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-20">
+    <section
+      id="results"
+      className="py-16 sm:py-20 px-5 sm:px-8 bg-[#F4FAF8] border-y-2 border-teal-100/80 scroll-mt-20"
+    >
       <div className="max-w-6xl mx-auto">
         <div className="text-center max-w-xl mx-auto mb-10">
           <span className="inline-block rounded-full bg-teal-100 text-teal-800 px-4 py-1 text-sm font-extrabold mb-2.5">
@@ -95,7 +98,7 @@ export default function ExamResults() {
               ))}
             </div>
 
-            <div className="rounded-[26px] border-2 border-slate-100 bg-[#F4FAF8] p-5 sm:p-6 flex-1">
+            <div className="rounded-[26px] border-2 border-teal-100 bg-white p-5 sm:p-6 flex-1">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3.5">
                 <h3 className="font-display text-lg sm:text-xl font-semibold text-slate-900">
                   ODTÜ Ders Notlarım

@@ -9,7 +9,7 @@ export default function FaqSection() {
   return (
     <section
       id="faq"
-      className="py-16 sm:py-20 px-5 sm:px-8 bg-[#F4FAF8] border-y-2 border-teal-100/80 scroll-mt-20"
+      className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-20"
     >
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-9">
@@ -30,7 +30,7 @@ export default function FaqSection() {
                 className={`rounded-[26px] border-2 bg-white overflow-hidden transition-all ${
                   isOpen
                     ? 'border-teal-300 shadow-[0_10px_28px_rgba(13,148,136,0.08)]'
-                    : 'border-white shadow-sm hover:border-teal-100'
+                    : 'border-slate-200/80 shadow-sm hover:border-teal-200'
                 }`}
               >
                 <button

@@ -6,8 +6,8 @@ import { assetPath } from '@/lib/basePath'
 import { buildWhatsAppUrl } from '@/lib/pricingConfig'
 
 const NAV_ITEMS = [
-  { id: 'about', label: 'Hakkımda' },
   { id: 'pricing', label: 'Fiyatlar' },
+  { id: 'about', label: 'Hakkımda' },
   { id: 'results', label: 'Sonuçlar' },
   { id: 'projects', label: 'Projeler' },
   { id: 'faq', label: 'SSS' },
@@ -24,7 +24,7 @@ export default function Navigation() {
 
       const scrollPosition = window.scrollY + 160
       if (window.scrollY < 100) {
-        setActiveSection('about')
+        setActiveSection('')
         return
       }
 

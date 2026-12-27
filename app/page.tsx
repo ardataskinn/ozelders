@@ -1,6 +1,7 @@
 import Navigation from '@/components/Navigation'
 import Hero from '@/components/Hero'
 import PricingSection from '@/components/PricingSection'
+import About from '@/components/About'
 import ExamResults from '@/components/ExamResults'
 import Projects from '@/components/Projects'
 import VolunteerWork from '@/components/VolunteerWork'
@@ -14,6 +15,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <PricingSection />
+        <About />
         <ExamResults />
         <Projects />
         <VolunteerWork />

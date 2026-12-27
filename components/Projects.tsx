@@ -42,10 +42,7 @@ export default function Projects() {
   ]
 
   return (
-    <section
-      id="projects"
-      className="py-16 sm:py-20 px-5 sm:px-8 bg-[#F4FAF8] border-y-2 border-teal-100/80 scroll-mt-20"
-    >
+    <section id="projects" className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-20">
       <div className="max-w-6xl mx-auto">
         <div className="text-center max-w-xl mx-auto mb-10">
           <span className="inline-block rounded-full bg-white border border-teal-200/80 text-teal-800 px-4 py-1 text-sm font-extrabold mb-2.5">
