@@ -9,7 +9,7 @@ import Achievements from '@/components/Achievements'
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#111C33]">
+    <div className="min-h-screen flex flex-col bg-white text-[#2A1E17]">
       <Navigation />
       <main className="flex-1">
         <Hero />
@@ -20,11 +20,11 @@ export default function Home() {
         <Projects />
         <Achievements />
       </main>
-      <footer className="w-full border-t border-stone-200/80 bg-white">
-        <div className="max-w-6xl mx-auto px-5 sm:px-8 py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm font-semibold text-stone-500">
+      <footer className="w-full border-t border-[#EAE0D5] bg-white">
+        <div className="max-w-6xl mx-auto px-5 sm:px-8 py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm font-semibold text-[#7B695D]">
           <span>
             © {new Date().getFullYear()}{' '}
-            <strong className="font-bold text-[#111C33]">Arda Taşkın</strong>. Tüm hakları
+            <strong className="font-bold text-[#2A1E17]">Arda Taşkın</strong>. Tüm hakları
             saklıdır.
           </span>
           <div className="flex flex-wrap items-center justify-center gap-5">
@@ -32,7 +32,7 @@ export default function Home() {
               href="https://odtubilgisayarkocluk.org/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[#111C33] transition-colors"
+              className="hover:text-[#B84A27] transition-colors"
             >
               odtubilgisayarkocluk.org
             </a>
@@ -40,7 +40,7 @@ export default function Home() {
               href="https://odtubilgisayarkocluk.org/yks-kocluk.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[#111C33] transition-colors"
+              className="hover:text-[#B84A27] transition-colors"
             >
               YKS Koçluğu
             </a>
@@ -48,7 +48,7 @@ export default function Home() {
               href="https://odtubilgisayarkocluk.org/lgs-kocluk.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-[#111C33] transition-colors"
+              className="hover:text-[#B84A27] transition-colors"
             >
               LGS Koçluğu
             </a>

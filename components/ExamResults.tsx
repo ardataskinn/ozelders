@@ -5,21 +5,21 @@ export default function ExamResults() {
       year: '2019',
       result: '%1,37',
       note: 'Yüzdelik dilim',
-      style: 'bg-[#FDF9F0] border-[#EADCC1] text-[#111C33]',
+      style: 'bg-[#FFF8F0] border-[#EED9C0] text-[#2A1E17]',
     },
     {
       exam: 'MSÜ Sayısal',
       year: '2023',
       result: '2335.',
       note: 'Hava Harp tüm mülakatlar geçildi',
-      style: 'bg-[#F4F6FA] border-[#DCE3F0] text-[#111C33]',
+      style: 'bg-[#FAF5EE] border-[#E8DDD0] text-[#2A1E17]',
     },
     {
       exam: 'ODTÜ EPE',
       year: '2024',
       result: '91.5',
       note: 'İngilizce Yeterlilik',
-      style: 'bg-[#F8F7F4] border-stone-200 text-[#111C33]',
+      style: 'bg-[#F5F7F2] border-[#DDE6D8] text-[#2A1E17]',
     },
   ]
 
@@ -38,37 +38,37 @@ export default function ExamResults() {
     <section id="results" className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-20">
       <div className="max-w-6xl mx-auto">
         <div className="text-center max-w-xl mx-auto mb-10">
-          <span className="inline-block rounded-full bg-[#FAF2E1] border border-[#E8D8B8] text-[#8A5D1A] px-4 py-1 text-sm font-bold mb-2.5">
+          <span className="inline-block rounded-full bg-[#FBF0E4] border border-[#EDD8BE] text-[#9A421D] px-4 py-1 text-sm font-bold mb-2.5">
             Akademik Geçmiş
           </span>
-          <h2 className="font-display text-3xl sm:text-5xl font-semibold text-[#111C33]">
+          <h2 className="font-display text-3xl sm:text-5xl font-semibold text-[#2A1E17]">
             Sınav Sonuçlarım
           </h2>
         </div>
 
-        {/* Prestigious Bento Grid */}
+        {/* Warm Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-5">
-          {/* Featured YKS Midnight Navy Card */}
-          <div className="md:col-span-5 rounded-[30px] bg-gradient-to-br from-[#111C33] via-[#172542] to-[#1D3056] p-7 sm:p-8 text-white shadow-[0_20px_46px_rgba(17,28,51,0.22)] flex flex-col justify-between">
+          {/* Featured YKS Warm Espresso/Terracotta Card */}
+          <div className="md:col-span-5 rounded-[30px] bg-gradient-to-br from-[#2A1E17] via-[#3A271E] to-[#523020] p-7 sm:p-8 text-white shadow-[0_20px_46px_rgba(42,30,23,0.22)] flex flex-col justify-between">
             <div className="flex items-center justify-between">
-              <span className="rounded-full bg-white/10 px-3.5 py-1 text-xs font-bold tracking-wide text-slate-200">
+              <span className="rounded-full bg-white/10 px-3.5 py-1 text-xs font-bold tracking-wide text-[#F5E7D8]">
                 YKS SAYISAL · 2023
               </span>
-              <span className="rounded-full bg-[#E5C07B] text-[#111C33] px-3 py-1 text-xs font-extrabold">
+              <span className="rounded-full bg-[#F3C27A] text-[#2A1E17] px-3 py-1 text-xs font-extrabold">
                 ODTÜ CENG
               </span>
             </div>
 
             <div className="my-6">
-              <div className="font-display text-5xl sm:text-6xl font-semibold leading-none text-[#FDF8EE]">
+              <div className="font-display text-5xl sm:text-6xl font-semibold leading-none text-[#FFF7ED]">
                 Türkiye 536.
               </div>
-              <p className="mt-3 text-base sm:text-lg font-medium text-slate-300 leading-relaxed">
+              <p className="mt-3 text-base sm:text-lg font-medium text-[#E5D3C4] leading-relaxed">
                 ODTÜ Bilgisayar Mühendisliği bölümüne yerleştiğim sıralama.
               </p>
             </div>
 
-            <div className="text-xs sm:text-sm font-bold text-[#E5C07B]">
+            <div className="text-xs sm:text-sm font-bold text-[#F3C27A]">
               Sınav stratejisi + güçlü matematik &amp; fen temeli
             </div>
           </div>
@@ -81,26 +81,26 @@ export default function ExamResults() {
                   key={item.exam}
                   className={`rounded-[26px] border p-5 flex flex-col justify-between ${item.style}`}
                 >
-                  <div className="flex items-center justify-between text-xs font-bold text-stone-500 mb-2">
+                  <div className="flex items-center justify-between text-xs font-bold text-[#7B695D] mb-2">
                     <span>{item.exam}</span>
                     <span>{item.year}</span>
                   </div>
                   <div className="font-display text-3xl sm:text-4xl font-semibold">
                     {item.result}
                   </div>
-                  <p className="mt-1.5 text-xs sm:text-sm font-bold text-stone-500 leading-snug">
+                  <p className="mt-1.5 text-xs sm:text-sm font-bold text-[#7B695D] leading-snug">
                     {item.note}
                   </p>
                 </div>
               ))}
             </div>
 
-            <div className="rounded-[26px] border border-stone-200/80 bg-[#F8F7F4] p-5 sm:p-6 flex-1">
+            <div className="rounded-[26px] border border-[#EAE0D5] bg-[#FBF8F3] p-5 sm:p-6 flex-1">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3.5">
-                <h3 className="font-display text-lg sm:text-xl font-semibold text-[#111C33]">
+                <h3 className="font-display text-lg sm:text-xl font-semibold text-[#2A1E17]">
                   ODTÜ Ders Notlarım
                 </h3>
-                <span className="text-xs font-bold text-stone-500">
+                <span className="text-xs font-bold text-[#7B695D]">
                   Matematik · Fizik · İngilizce
                 </span>
               </div>
@@ -108,16 +108,16 @@ export default function ExamResults() {
                 {courseGrades.map((course) => (
                   <div
                     key={course.course}
-                    className="rounded-2xl border border-stone-200/80 bg-white px-3 py-2.5 flex items-center justify-between gap-2"
+                    className="rounded-2xl border border-[#EAE0D5] bg-white px-3 py-2.5 flex items-center justify-between gap-2"
                   >
-                    <span className="text-xs sm:text-sm font-bold text-stone-700 truncate">
+                    <span className="text-xs sm:text-sm font-bold text-[#4D3D33] truncate">
                       {course.course}
                     </span>
                     <span
                       className={`rounded-full px-2.5 py-0.5 text-xs font-extrabold flex-shrink-0 ${
                         course.grade === 'AA'
-                          ? 'bg-[#111C33] text-[#F5D693]'
-                          : 'bg-[#FAF2E1] text-[#8A5D1A]'
+                          ? 'bg-[#B84A27] text-white'
+                          : 'bg-[#FBF0E4] text-[#9A421D]'
                       }`}
                     >
                       {course.grade}

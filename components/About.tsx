@@ -2,9 +2,9 @@ import Image from 'next/image'
 import { assetPath } from '@/lib/basePath'
 
 const TRAITS = [
-  { label: 'Sabırlı & pozitif iletişim', style: 'bg-[#FAF2E1] text-[#7C5418]' },
-  { label: 'Ezbersiz anlatım', style: 'bg-[#EEF2F9] text-[#172542]' },
-  { label: 'Rahat soru sorma ortamı', style: 'bg-[#F5F4F0] text-stone-800' },
+  { label: 'Sabırlı & pozitif iletişim', style: 'bg-[#FBF0E4] text-[#9A421D]' },
+  { label: 'Ezbersiz anlatım', style: 'bg-[#F5E9D6] text-[#78481A]' },
+  { label: 'Rahat soru sorma ortamı', style: 'bg-[#F3EFEA] text-[#4D3D33]' },
 ]
 
 export default function About() {
@@ -14,15 +14,15 @@ export default function About() {
       className="py-12 sm:py-16 px-5 sm:px-8 bg-white scroll-mt-20"
     >
       <div className="max-w-6xl mx-auto">
-        <div className="relative overflow-hidden rounded-[34px] border border-stone-200/90 bg-gradient-to-br from-[#F8F7F4] via-white to-[#FDF9F0] p-7 sm:p-11 grid md:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <div className="relative overflow-hidden rounded-[34px] border border-[#EAE0D5] bg-gradient-to-br from-[#FBF8F3] via-white to-[#FFF6EC] p-7 sm:p-11 grid md:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div className="md:col-span-7 order-2 md:order-1">
-            <span className="inline-block rounded-full bg-[#FAF2E1] border border-[#E8D8B8] text-[#8A5D1A] px-3.5 py-1 text-sm font-bold mb-3">
+            <span className="inline-block rounded-full bg-[#FBF0E4] border border-[#EDD8BE] text-[#9A421D] px-3.5 py-1 text-sm font-bold mb-3">
               Hakkımda
             </span>
-            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#111C33] mb-4">
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-[#2A1E17] mb-4">
               Merhaba, Ben Arda Taşkın
             </h2>
-            <div className="space-y-3.5 text-base sm:text-lg font-medium text-stone-600 leading-relaxed">
+            <div className="space-y-3.5 text-base sm:text-lg font-medium text-[#6B5A4E] leading-relaxed">
               <p>
                 ODTÜ Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Karmaşık görünen konuları
                 sadeleştirip pratik mantıkla aktarmayı seviyorum.
@@ -49,9 +49,9 @@ export default function About() {
             <div className="relative">
               <div
                 aria-hidden="true"
-                className="absolute -inset-3 rounded-[38px] bg-gradient-to-tr from-[#EADCC1] via-[#E5E8F0] to-[#F3E6CC] rotate-2"
+                className="absolute -inset-3 rounded-[38px] bg-gradient-to-tr from-[#F2C99A] via-[#F7DFBE] to-[#E8B093] rotate-2"
               />
-              <div className="relative w-60 sm:w-72 aspect-square rounded-[32px] overflow-hidden border-4 border-white bg-stone-100 shadow-[0_18px_40px_rgba(17,28,51,0.12)]">
+              <div className="relative w-60 sm:w-72 aspect-square rounded-[32px] overflow-hidden border-4 border-white bg-[#F6F1EA] shadow-[0_18px_40px_rgba(42,30,23,0.14)]">
                 <Image
                   src={assetPath('/resmim.jpg')}
                   alt="Arda Taşkın"

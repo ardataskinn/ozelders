@@ -62,8 +62,8 @@ export default function Navigation() {
         <nav
           className={`flex items-center justify-between gap-2 rounded-full px-2.5 sm:px-3.5 py-2 transition-all duration-300 ${
             isScrolled || mobileOpen
-              ? 'bg-white/95 backdrop-blur-xl border border-stone-200/90 shadow-[0_12px_36px_rgba(17,28,51,0.08)]'
-              : 'bg-white/90 backdrop-blur-md border border-stone-200/75 shadow-[0_6px_22px_rgba(17,28,51,0.05)]'
+              ? 'bg-white/95 backdrop-blur-xl border border-[#EAE0D5] shadow-[0_12px_36px_rgba(42,30,23,0.08)]'
+              : 'bg-white/90 backdrop-blur-md border border-[#EDE5DC] shadow-[0_6px_22px_rgba(42,30,23,0.05)]'
           }`}
         >
           {/* Left: Circular avatar + name */}
@@ -73,10 +73,10 @@ export default function Navigation() {
               setMobileOpen(false)
               window.scrollTo({ top: 0, behavior: 'smooth' })
             }}
-            className="flex items-center gap-2.5 pl-0.5 pr-2 py-0.5 rounded-full hover:bg-stone-50 transition-colors group"
+            className="flex items-center gap-2.5 pl-0.5 pr-2 py-0.5 rounded-full hover:bg-[#FAF6F0] transition-colors group"
           >
             <div className="relative h-10 w-10 flex-shrink-0">
-              <div className="relative h-10 w-10 rounded-full overflow-hidden ring-2 ring-[#E8DEC8] group-hover:ring-[#C48B32] transition-all">
+              <div className="relative h-10 w-10 rounded-full overflow-hidden ring-2 ring-[#F0DFC8] group-hover:ring-[#B84A27] transition-all">
                 <Image
                   src={assetPath('/resmim.jpg')}
                   alt="Arda Taşkın"
@@ -87,21 +87,21 @@ export default function Navigation() {
               </div>
               <span
                 title="Yeni dönem müsait"
-                className="absolute -bottom-0.5 -right-0.5 h-3.5 w-3.5 rounded-full bg-emerald-500 border-2 border-white"
+                className="absolute -bottom-0.5 -right-0.5 h-3.5 w-3.5 rounded-full bg-[#4B8A5B] border-2 border-white"
               />
             </div>
             <div className="text-left leading-tight">
-              <div className="font-display text-[17px] font-semibold text-[#111C33]">
+              <div className="font-display text-[17px] font-semibold text-[#2A1E17]">
                 Arda Taşkın
               </div>
-              <div className="text-[11px] font-bold text-[#9A6B22]">
+              <div className="text-[11px] font-bold text-[#B84A27]">
                 Özel Ders &amp; Koçluk
               </div>
             </div>
           </button>
 
-          {/* Center: Clean pill tabs */}
-          <div className="hidden md:flex items-center gap-1 rounded-full bg-[#F5F4F0] p-1">
+          {/* Center: Clean warm pill tabs */}
+          <div className="hidden md:flex items-center gap-1 rounded-full bg-[#F6F1EA] p-1">
             {NAV_ITEMS.map((item) => {
               const isActive = activeSection === item.id
               return (
@@ -111,8 +111,8 @@ export default function Navigation() {
                   onClick={() => scrollToSection(item.id)}
                   className={`px-4 py-1.5 rounded-full text-[14.5px] font-bold transition-all ${
                     isActive
-                      ? 'bg-white text-[#111C33] shadow-sm'
-                      : 'text-stone-600 hover:text-[#111C33]'
+                      ? 'bg-white text-[#2A1E17] shadow-sm'
+                      : 'text-[#6E5C50] hover:text-[#2A1E17]'
                   }`}
                 >
                   {item.label}
@@ -121,13 +121,13 @@ export default function Navigation() {
             })}
           </div>
 
-          {/* Right: Champagne Koçluk + Midnight Navy WhatsApp */}
+          {/* Right: Warm Honey Koçluk + Terracotta WhatsApp */}
           <div className="hidden md:flex items-center gap-2">
             <a
               href="https://odtubilgisayarkocluk.org/"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3.5 py-2 rounded-full text-[14px] font-bold text-[#8A5D1A] bg-[#FAF2E1] hover:bg-[#F3E4C4] transition-colors"
+              className="px-3.5 py-2 rounded-full text-[14px] font-bold text-[#9A421D] bg-[#FBF0E4] hover:bg-[#F5E1CC] transition-colors"
             >
               Koçluk ↗
             </a>
@@ -135,7 +135,7 @@ export default function Navigation() {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-[14.5px] font-bold bg-[#111C33] text-white shadow-[0_6px_18px_rgba(17,28,51,0.18)] hover:bg-[#1C2D4F] transition-all"
+              className="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-[14.5px] font-bold bg-[#B84A27] text-white shadow-[0_6px_18px_rgba(184,74,39,0.24)] hover:bg-[#A03E1F] transition-all"
             >
               <span>WhatsApp</span>
             </a>
@@ -147,7 +147,7 @@ export default function Navigation() {
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2 rounded-full text-xs font-bold bg-[#111C33] text-white"
+              className="px-4 py-2 rounded-full text-xs font-bold bg-[#B84A27] text-white"
             >
               WhatsApp
             </a>
@@ -155,7 +155,7 @@ export default function Navigation() {
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-label="Menüyü aç veya kapat"
-              className="inline-flex items-center justify-center h-9 w-9 rounded-full bg-[#F5F4F0] text-[#111C33] hover:bg-stone-200 transition-colors"
+              className="inline-flex items-center justify-center h-9 w-9 rounded-full bg-[#F6F1EA] text-[#2A1E17] hover:bg-[#EDE4D8] transition-colors"
             >
               {mobileOpen ? (
                 <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.2}>
@@ -172,7 +172,7 @@ export default function Navigation() {
 
         {/* Mobile menu */}
         {mobileOpen && (
-          <div className="md:hidden mt-2.5 rounded-[28px] border border-stone-200 bg-white/98 backdrop-blur-xl p-3 shadow-[0_18px_40px_rgba(17,28,51,0.12)] space-y-1">
+          <div className="md:hidden mt-2.5 rounded-[28px] border border-[#EAE0D5] bg-white/98 backdrop-blur-xl p-3 shadow-[0_18px_40px_rgba(42,30,23,0.12)] space-y-1">
             {NAV_ITEMS.map((item) => (
               <button
                 key={item.id}
@@ -180,8 +180,8 @@ export default function Navigation() {
                 onClick={() => scrollToSection(item.id)}
                 className={`block w-full text-left px-4 py-3 rounded-2xl text-base font-bold transition-colors ${
                   activeSection === item.id
-                    ? 'bg-[#F5F4F0] text-[#111C33]'
-                    : 'text-stone-600 hover:bg-stone-50'
+                    ? 'bg-[#F6F1EA] text-[#2A1E17]'
+                    : 'text-[#6E5C50] hover:bg-[#FAF6F0]'
                 }`}
               >
                 {item.label}
@@ -191,7 +191,7 @@ export default function Navigation() {
               href="https://odtubilgisayarkocluk.org/"
               target="_blank"
               rel="noopener noreferrer"
-              className="block w-full px-4 py-3 rounded-2xl text-base font-bold text-[#8A5D1A] bg-[#FAF2E1]"
+              className="block w-full px-4 py-3 rounded-2xl text-base font-bold text-[#9A421D] bg-[#FBF0E4]"
             >
               Koçluk Sayfası (odtubilgisayarkocluk.org) ↗
             </a>

@@ -56,10 +56,10 @@ export default function Projects() {
     <section id="projects" className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-20">
       <div className="max-w-6xl mx-auto">
         <div className="text-center max-w-xl mx-auto mb-10">
-          <span className="inline-block rounded-full bg-[#F5F4F0] text-stone-700 px-4 py-1 text-sm font-bold mb-2.5">
+          <span className="inline-block rounded-full bg-[#F6F1EA] text-[#6E5C50] px-4 py-1 text-sm font-bold mb-2.5">
             Ders Dışı Çalışmalar
           </span>
-          <h2 className="font-display text-3xl sm:text-5xl font-semibold text-[#111C33]">
+          <h2 className="font-display text-3xl sm:text-5xl font-semibold text-[#2A1E17]">
             Projeler &amp; Gönüllülük
           </h2>
         </div>
@@ -69,9 +69,9 @@ export default function Projects() {
           {projects.map((project) => (
             <div
               key={project.title}
-              className="rounded-[26px] border border-stone-200/90 bg-white p-6 flex items-start gap-4 shadow-[0_6px_20px_rgba(17,28,51,0.03)] hover:border-[#DFCCA6] hover:-translate-y-0.5 transition-all"
+              className="rounded-[26px] border border-[#EAE0D5] bg-white p-6 flex items-start gap-4 shadow-[0_6px_20px_rgba(42,30,23,0.03)] hover:border-[#E5C6A4] hover:-translate-y-0.5 transition-all"
             >
-              <div className="h-14 w-14 rounded-2xl border border-stone-200/80 bg-[#F8F7F4] flex-shrink-0 flex items-center justify-center overflow-hidden p-2">
+              <div className="h-14 w-14 rounded-2xl border border-[#EAE0D5] bg-[#FBF8F3] flex-shrink-0 flex items-center justify-center overflow-hidden p-2">
                 <Image
                   src={project.image}
                   alt={project.title}
@@ -82,14 +82,14 @@ export default function Projects() {
               </div>
               <div className="min-w-0 flex-1">
                 <div className="flex flex-wrap items-center gap-2">
-                  <h3 className="font-display text-xl font-semibold text-[#111C33]">
+                  <h3 className="font-display text-xl font-semibold text-[#2A1E17]">
                     {project.title}
                   </h3>
-                  <span className="rounded-full bg-[#F5F4F0] px-2.5 py-0.5 text-[11px] font-bold text-stone-600">
+                  <span className="rounded-full bg-[#F6F1EA] px-2.5 py-0.5 text-[11px] font-bold text-[#6E5C50]">
                     {project.tag}
                   </span>
                 </div>
-                <p className="mt-2 text-sm sm:text-base font-medium text-stone-600 leading-relaxed">
+                <p className="mt-2 text-sm sm:text-base font-medium text-[#6B5A4E] leading-relaxed">
                   {project.description}
                 </p>
                 {project.link && (
@@ -97,7 +97,7 @@ export default function Projects() {
                     href={project.link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-2.5 inline-flex items-center text-sm font-bold text-[#9A6B22] hover:text-[#7C5418]"
+                    className="mt-2.5 inline-flex items-center text-sm font-bold text-[#B84A27] hover:text-[#8E3317]"
                   >
                     {project.link.label}
                   </a>
@@ -112,9 +112,9 @@ export default function Projects() {
           {volunteerWorks.map((work) => (
             <div
               key={work.title}
-              className="rounded-[24px] border border-stone-200/80 bg-[#F8F7F4] p-5 flex items-center gap-3.5"
+              className="rounded-[24px] border border-[#EAE0D5] bg-[#FBF8F3] p-5 flex items-center gap-3.5"
             >
-              <div className="relative h-12 w-12 flex-shrink-0 rounded-xl border border-stone-200/80 bg-white p-1">
+              <div className="relative h-12 w-12 flex-shrink-0 rounded-xl border border-[#EAE0D5] bg-white p-1">
                 <Image
                   src={assetPath(work.logo)}
                   alt={work.title}
@@ -123,31 +123,31 @@ export default function Projects() {
                 />
               </div>
               <div className="min-w-0">
-                <h3 className="font-display text-base font-semibold text-[#111C33] truncate">
+                <h3 className="font-display text-base font-semibold text-[#2A1E17] truncate">
                   {work.title}
                 </h3>
-                <p className="text-[11px] font-bold text-stone-400">{work.period}</p>
-                <p className="mt-0.5 text-xs font-medium text-stone-600 leading-snug">
+                <p className="text-[11px] font-bold text-[#9A897D]">{work.period}</p>
+                <p className="mt-0.5 text-xs font-medium text-[#6B5A4E] leading-snug">
                   {work.description}
                 </p>
               </div>
             </div>
           ))}
 
-          <div className="rounded-[24px] border border-[#E6D3AD] bg-[#FDF9F0] p-5 flex items-center gap-3.5">
-            <div className="h-12 w-12 flex-shrink-0 rounded-xl bg-[#111C33] text-[#F5D693] flex items-center justify-center font-display text-lg font-semibold">
+          <div className="rounded-[24px] border border-[#ECD3B5] bg-[#FFF8F0] p-5 flex items-center gap-3.5">
+            <div className="h-12 w-12 flex-shrink-0 rounded-xl bg-[#B84A27] text-[#FFF7ED] flex items-center justify-center font-display text-lg font-semibold">
               AT
             </div>
             <div className="min-w-0">
               <div className="flex items-center gap-1.5">
-                <h3 className="font-display text-base font-semibold text-[#111C33] truncate">
+                <h3 className="font-display text-base font-semibold text-[#2A1E17] truncate">
                   Arda Taşkın Akademi
                 </h3>
-                <span className="rounded-full bg-[#E5C07B] text-[#111C33] px-2 py-0.5 text-[10px] font-extrabold">
+                <span className="rounded-full bg-[#F3C27A] text-[#2A1E17] px-2 py-0.5 text-[10px] font-extrabold">
                   Yakında
                 </span>
               </div>
-              <p className="mt-1 text-xs font-medium text-stone-600 leading-snug">
+              <p className="mt-1 text-xs font-medium text-[#6B5A4E] leading-snug">
                 Konu anlatımları, özgün sorular ve çalışma takibi platformum.
               </p>
             </div>
