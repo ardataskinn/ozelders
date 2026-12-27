@@ -2,8 +2,8 @@ export type LessonMode = 'online' | 'inPerson'
 
 export const CONTACT = {
   whatsappNumber: '905528276002',
-  locationNote:
-    'Okul dönemlerinde Ankara Çankaya\'dayım, yaz aylarında genellikle Mersin veya Ankara\'da oluyorum. Ankara içi yüz yüze derslerde ulaşımı kendim sağlıyorum; online derslerde Türkiye\'nin her yerinden birlikte çalışabiliyoruz.',
+  locationShort:
+    'Okul döneminde Ankara Çankaya (yüz yüze ulaşım bana ait) · Yazın Ankara & Mersin · Online her yerden.',
 }
 
 export function buildWhatsAppUrl(message: string): string {
@@ -15,21 +15,17 @@ export function buildWhatsAppUrl(message: string): string {
  * İstediğin zaman sadece bu dosyadaki rakamları ve metinleri güncelleyebilirsin.
  */
 export const FIRST_LESSON_CAMPAIGN = {
-  badge: 'İlk Derse Özel Kampanya',
-  title: 'Tanışma & Seviye Tespit Dersi',
+  badge: 'İlk Derse Özel',
+  title: 'Tanışma & Seviye Dersi',
   subtitle:
-    'Önce tek bir ders yapalım; öğrencinin anlatımıma ısınıp ısınmadığını ve eksiklerini birlikte görelim. Beğenmezseniz devam etme zorunluluğu yok.',
+    'Önce tek ders yapalım, anlatımımı görün. Beğenmezseniz devam zorunluluğu yok.',
   duration: '50 dk',
-  highlights: [
-    'Seviye ve konu eksiği tespiti',
-    'Öğrenciye uygun çalışma önerisi',
-    'Ders sonrası veliye kısa geri bildirim',
-  ],
+  highlights: ['Seviye tespiti', 'Çalışma önerisi', 'Veli geri bildirimi'],
   pricing: {
     online: {
       price: '450 ₺',
       originalPrice: '900 ₺',
-      discountLabel: '%50 İndirimli',
+      discountLabel: '%50 İndirim',
     },
     inPerson: {
       price: '650 ₺',
@@ -63,31 +59,30 @@ export const LESSON_PACKAGES: LessonPackage[] = [
   {
     id: 'single',
     name: 'Tek Ders',
-    tagline: 'Yazılı sınav öncesi prova, takılınan tek bir konu ya da hızlı soru çözümü için.',
+    tagline: 'Yazılı öncesi prova veya tek konu desteği.',
     lessonCountLabel: '1 Ders',
     durationPerLesson: '60 dk',
     pricing: {
       online: {
         total: '900 ₺',
-        perLesson: 'Tek seferlik, taahhütsüz',
+        perLesson: 'Taahhütsüz tek ders',
       },
       inPerson: {
         total: '1.200 ₺',
-        perLesson: 'Ankara içi ulaşım dahil',
+        perLesson: 'Ankara ulaşım dahil',
       },
     },
     features: [
       'Konu anlatımı veya soru çözümü',
-      'Yazılı öncesi eksik kapatma',
-      'Ders notlarının PDF paylaşımı',
-      'Paket zorunluluğu yok',
+      'Yazılı öncesi hızlı tekrar',
+      'PDF ders notu paylaşımı',
     ],
     ctaText: 'Tek Ders Planla',
   },
   {
     id: 'monthly-4',
     name: 'Aylık 4 Ders',
-    tagline: 'Haftada 1 düzenli dersle kalıcı temel kurmak ve notları istikrarlı yükseltmek için.',
+    tagline: 'Haftada 1 düzenli dersle sağlam temel.',
     badge: 'En Çok Seçilen',
     highlighted: true,
     lessonCountLabel: 'Haftada 1 · 4 Ders',
@@ -105,18 +100,17 @@ export const LESSON_PACKAGES: LessonPackage[] = [
       },
     },
     features: [
-      'Haftalık düzenli birebir ders',
-      'Kişiye özel ödev ve tekrar takvimi',
-      'Deneme ve yazılı analizi',
+      'Haftalık birebir ders (LGS / Ortaokul)',
+      'Kişiye özel ödev ve tekrar planı',
+      'Deneme & yazılı analizi',
       'Ders dışı WhatsApp soru desteği',
-      'Aylık veli gelişim özeti',
     ],
     ctaText: 'Bu Paketle Başla',
   },
   {
     id: 'intensive-8',
     name: 'Aylık 8 Ders',
-    tagline: 'Haftada 2 dersle eksikleri hızla kapatmak ve LGS\'ye güçlü hazırlanmak için.',
+    tagline: 'Haftada 2 dersle hızlı net artışı.',
     badge: 'Yoğun Tempo',
     lessonCountLabel: 'Haftada 2 · 8 Ders',
     durationPerLesson: '60 dk',
@@ -134,7 +128,7 @@ export const LESSON_PACKAGES: LessonPackage[] = [
     },
     features: [
       'Haftada 2 yoğun konu + soru pratiği',
-      'Detaylı deneme ve hata analizi',
+      'Nokta atışı hata & deneme analizi',
       'Sınav stratejisi ve hız kazanımı',
       'Öncelikli gün ve saat seçimi',
     ],
@@ -145,45 +139,45 @@ export const LESSON_PACKAGES: LessonPackage[] = [
 export const PROCESS_STEPS = [
   {
     step: '1',
-    title: 'WhatsApp\'tan kısa mesaj',
-    description: 'Sınıf seviyesini, hedefi ve müsait günleri 2 dakikada konuşuyoruz.',
+    title: 'Kısa mesaj',
+    description: 'Sınıfı ve uygun günleri WhatsApp\'tan 2 dakikada konuşalım.',
   },
   {
     step: '2',
-    title: 'İndirimli tanışma dersi',
-    description: 'İlk derste hem konuyu işliyor hem de uyumumuzu görüyoruz. Zorunluluk yok.',
+    title: 'Tanışma dersi',
+    description: 'İndirimli ilk derste seviyeyi ve uyumumuzu görelim.',
   },
   {
     step: '3',
-    title: 'Keyifli ve düzenli takip',
-    description: 'İçinize sinerse haftalık programa geçip gelişimi birlikte takip ediyoruz.',
+    title: 'Düzenli takip',
+    description: 'Memnun kalırsanız haftalık programa geçelim.',
   },
 ]
 
 export const FAQ_ITEMS = [
   {
-    question: 'Hangi sınıf seviyeleri ve dersler için özel ders veriyorsun?',
+    question: 'Hangi sınıflara ve derslere özel ders veriyorsun?',
     answer:
-      'Ağırlıklı olarak ortaokul (5, 6, 7. sınıflar) ve LGS (8. sınıf) Matematik ve Fen Bilimleri derslerinde birebir çalışıyorum. YKS ve LGS öğrencileri için ayrıca tam kapsamlı sınav koçluğu sunuyorum.',
+      'Ortaokul (5–7. sınıf) ve LGS (8. sınıf) Matematik ile Fen Bilimleri. YKS ve LGS için ayrıca birebir sınav koçluğu veriyorum.',
   },
   {
-    question: 'Online dersler nasıl işliyor, verimli oluyor mu?',
+    question: 'Online dersler nasıl işliyor?',
     answer:
-      'Grafik tablet ve canlı etkileşimli tahta üzerinden işliyoruz. Öğrenci tahtayı çok net takip ediyor, çözdüğümüz tüm sorular ve notlar ders sonunda PDF olarak paylaşılıyor.',
+      'Grafik tablet ve canlı tahta üzerinden işliyoruz. Çözdüğümüz tüm soru ve notlar ders sonunda PDF olarak paylaşılıyor.',
   },
   {
-    question: 'Ankara yüz yüze derslerde ulaşım nasıl sağlanıyor?',
+    question: 'Ankara yüz yüze derslerde ulaşım nasıl oluyor?',
     answer:
-      'Okul dönemlerinde Ankara Çankaya\'da ikamet ediyorum ve Ankara içi yüz yüze derslerde ulaşımı kendim sağlıyorum. Semt ve saat uygunluğunu mesajla hızlıca netleştirebiliriz.',
+      'Okul döneminde Ankara Çankaya\'dayım ve Ankara içi ulaşımı kendim sağlıyorum. Semt ve saat uygunluğunu mesajla netleştirebiliriz.',
   },
   {
-    question: 'İlk tanışma dersinden sonra pakete geçmek zorunlu mu?',
+    question: 'İlk dersten sonra devam etmek zorunlu mu?',
     answer:
-      'Kesinlikle hayır. İlk dersin amacı öğrencinin anlatım tarzıma alışması, benim de öğrencinin seviyesini görmemdir. Uyum yakalarsak birlikte devam ederiz.',
+      'Hayır. İlk ders tamamen tanışma ve seviye tespiti amaçlıdır; içinize sinerse devam ederiz.',
   },
   {
-    question: 'Ders erteleme ve ödeme nasıl yapılıyor?',
+    question: 'İptal, erteleme ve ödeme nasıl yapılıyor?',
     answer:
-      'Ders saatinden en az 12 saat önce haber verildiğinde dersi uygun başka bir güne ücretsiz kaydırabiliyoruz. Ödemeler tek derste ders sonrası, paketlerde paket başlangıcında havale/EFT ile yapılabilir.',
+      '12 saat önceden haber verildiğinde dersi ücretsiz erteleyebiliyoruz. Ödeme havale/EFT ile (tek derste ders sonrası, paketlerde başlangıçta) yapılır.',
   },
 ]
