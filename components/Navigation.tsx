@@ -1,145 +1,182 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useEffect, useState } from 'react'
+import { buildWhatsAppUrl } from '@/lib/pricingConfig'
+
+const NAV_ITEMS = [
+  { id: 'pricing', label: 'Fiyatlar & Paketler' },
+  { id: 'how-it-works', label: 'Nasıl İşliyor?' },
+  { id: 'results', label: 'Sınav Sonuçları' },
+  { id: 'about', label: 'Hakkımda' },
+  { id: 'faq', label: 'SSS' },
+]
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false)
   const [activeSection, setActiveSection] = useState('')
+  const [mobileOpen, setMobileOpen] = useState(false)
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50)
-      
-      // Aktif bölümü belirle
-      const sections = ['about', 'results', 'projects', 'services', 'contact']
-      const scrollPosition = window.scrollY + 150
+      setIsScrolled(window.scrollY > 16)
 
-      // Sayfa en üstteyse aktif bölüm yok
+      const scrollPosition = window.scrollY + 140
       if (window.scrollY < 100) {
         setActiveSection('')
         return
       }
 
-      // En son görünen bölümü bul
-      let currentSection = ''
-      for (let i = sections.length - 1; i >= 0; i--) {
-        const section = document.getElementById(sections[i])
-        if (section) {
-          const sectionTop = section.offsetTop
-          const sectionHeight = section.offsetHeight
-          if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
-            currentSection = sections[i]
-            break
-          }
+      let current = ''
+      for (let i = NAV_ITEMS.length - 1; i >= 0; i--) {
+        const el = document.getElementById(NAV_ITEMS[i].id)
+        if (el && scrollPosition >= el.offsetTop) {
+          current = NAV_ITEMS[i].id
+          break
         }
       }
-      
-      setActiveSection(currentSection)
+      setActiveSection(current)
     }
-    
-    window.addEventListener('scroll', handleScroll)
-    handleScroll() // İlk yüklemede kontrol et
+
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    handleScroll()
     return () => window.removeEventListener('scroll', handleScroll)
   }, [])
 
   const scrollToSection = (id: string) => {
-    const element = document.getElementById(id)
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' })
+    setMobileOpen(false)
+    const el = document.getElementById(id)
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' })
       setActiveSection(id)
     }
   }
 
+  const whatsappHref = buildWhatsAppUrl(
+    'Merhaba Arda Hocam, özel ders ve ilk ders kampanyası hakkında bilgi almak istiyorum.'
+  )
+
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? 'bg-white/95 shadow-lg backdrop-blur-sm'
-          : 'bg-gradient-to-r from-primary-600/90 via-primary-500/90 to-accent-500/90'
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-200 ${
+        isScrolled || mobileOpen
+          ? 'bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-[0_1px_12px_rgba(15,23,42,0.05)]'
+          : 'bg-white/80 backdrop-blur-sm border-b border-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <div className="flex-shrink-0 flex items-center gap-3">
-            <div className="h-9 w-9 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center text-lg font-bold text-white shadow-sm">
+          {/* Brand */}
+          <button
+            type="button"
+            onClick={() => {
+              setMobileOpen(false)
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }}
+            className="flex items-center gap-2.5 text-left group"
+          >
+            <div className="h-9 w-9 rounded-xl bg-slate-900 text-white flex items-center justify-center text-sm font-bold tracking-tight transition-transform group-hover:scale-105">
               AT
             </div>
             <div className="leading-tight">
-              <div className="text-lg sm:text-xl font-semibold tracking-wide text-white drop-shadow-sm">
+              <div className="text-[15px] font-semibold tracking-tight text-slate-900">
                 Arda Taşkın
               </div>
-              <div className="text-[11px] sm:text-xs text-primary-100/90">
-                Öğretmen & Eğitim Koçu
+              <div className="text-[11px] font-medium text-slate-500">
+                Özel Ders &amp; Eğitim Koçu
               </div>
             </div>
+          </button>
+
+          {/* Desktop links */}
+          <div className="hidden md:flex items-center gap-1">
+            {NAV_ITEMS.map((item) => {
+              const isActive = activeSection === item.id
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => scrollToSection(item.id)}
+                  className={`px-3 py-2 rounded-lg text-[13.5px] font-medium transition-colors ${
+                    isActive
+                      ? 'text-slate-900 bg-slate-100'
+                      : 'text-slate-600 hover:text-slate-900 hover:bg-slate-50'
+                  }`}
+                >
+                  {item.label}
+                </button>
+              )
+            })}
+            <a
+              href="https://odtubilgisayarkocluk.org/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ml-1 px-3 py-2 rounded-lg text-[13.5px] font-medium text-primary-700 hover:bg-primary-50 transition-colors"
+            >
+              Koçluk ↗
+            </a>
+            <a
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ml-2 px-4 py-2 rounded-xl text-[13.5px] font-semibold bg-slate-900 text-white hover:bg-slate-800 transition-colors shadow-sm"
+            >
+              WhatsApp
+            </a>
           </div>
-          <div className="hidden md:block">
-            <div className="ml-10 flex items-baseline space-x-4">
-              <button
-                onClick={() => scrollToSection('about')}
-                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
-                  activeSection === 'about'
-                    ? 'text-primary-600 bg-white shadow-sm'
-                    : 'text-white/90 hover:text-white'
-                }`}
-              >
-                Hakkımda
-              </button>
-              <button
-                onClick={() => scrollToSection('results')}
-                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
-                  activeSection === 'results'
-                    ? 'text-primary-600 bg-white shadow-sm'
-                    : 'text-white/90 hover:text-white'
-                }`}
-              >
-                Sınav Sonuçları
-              </button>
-              <button
-                onClick={() => scrollToSection('projects')}
-                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
-                  activeSection === 'projects'
-                    ? 'text-primary-600 bg-white shadow-sm'
-                    : 'text-white/90 hover:text-white'
-                }`}
-              >
-                Projelerim
-              </button>
-              <button
-                onClick={() => scrollToSection('services')}
-                className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
-                  activeSection === 'services'
-                    ? 'text-primary-600 bg-white shadow-sm'
-                    : isScrolled
-                    ? 'text-gray-700 hover:text-primary-600'
-                    : 'text-white/90 hover:text-white'
-                }`}
-              >
-                Hizmetlerim
-              </button>
-              <a
-                href="https://odtubilgisayarkocluk.org/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-3.5 py-2 rounded-md text-sm font-semibold bg-amber-400 text-slate-900 hover:bg-amber-300 transition-colors shadow-sm"
-              >
-                Koçluk ↗
-              </a>
-              <button
-                onClick={() => scrollToSection('contact')}
-                className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
-                  activeSection === 'contact'
-                    ? 'bg-primary-700 text-white'
-                    : 'bg-primary-600 text-white hover:bg-primary-700'
-                }`}
-              >
-                İletişim
-              </button>
-            </div>
+
+          {/* Mobile menu button */}
+          <div className="flex items-center gap-2 md:hidden">
+            <a
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white"
+            >
+              WhatsApp
+            </a>
+            <button
+              type="button"
+              onClick={() => setMobileOpen((prev) => !prev)}
+              aria-label="Menüyü aç veya kapat"
+              className="inline-flex items-center justify-center p-2 rounded-lg text-slate-600 hover:text-slate-900 hover:bg-slate-100"
+            >
+              {mobileOpen ? (
+                <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              ) : (
+                <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+              )}
+            </button>
           </div>
         </div>
       </div>
+
+      {/* Mobile menu panel */}
+      {mobileOpen && (
+        <div className="md:hidden border-t border-slate-100 bg-white px-4 pt-2 pb-4 space-y-1">
+          {NAV_ITEMS.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => scrollToSection(item.id)}
+              className="block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-900"
+            >
+              {item.label}
+            </button>
+          ))}
+          <a
+            href="https://odtubilgisayarkocluk.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block w-full px-3 py-2.5 rounded-lg text-sm font-semibold text-primary-700 hover:bg-primary-50"
+          >
+            Koçluk Sayfası (odtubilgisayarkocluk.org) ↗
+          </a>
+        </div>
+      )}
     </nav>
   )
 }
-

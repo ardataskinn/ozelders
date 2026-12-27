@@ -1,34 +1,40 @@
-import About from '@/components/About'
+import Navigation from '@/components/Navigation'
+import Hero from '@/components/Hero'
+import PricingSection from '@/components/PricingSection'
 import ExamResults from '@/components/ExamResults'
+import About from '@/components/About'
+import FaqSection from '@/components/FaqSection'
 import Projects from '@/components/Projects'
 import VolunteerWork from '@/components/VolunteerWork'
-import Services from '@/components/Services'
 import Achievements from '@/components/Achievements'
-import Navigation from '@/components/Navigation'
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col bg-gradient-to-br from-blue-50 via-white to-orange-50">
+    <div className="min-h-screen flex flex-col bg-white text-slate-900">
+      <Navigation />
       <main className="flex-1">
-        <Navigation />
-        <About />
+        <Hero />
+        <PricingSection />
         <ExamResults />
+        <About />
+        <FaqSection />
         <Projects />
         <VolunteerWork />
-        <Services />
         <Achievements />
       </main>
-      <footer className="w-full mt-8 border-t border-white/20 bg-gradient-to-r from-primary-900 via-slate-900 to-accent-900/90">
-        <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-slate-200">
-          <span className="tracking-wide">
-            © {new Date().getFullYear()} <span className="font-semibold text-primary-200">Arda Taşkın</span>. Tüm hakları saklıdır.
+      <footer className="w-full border-t border-slate-200 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-slate-500">
+          <span>
+            © {new Date().getFullYear()}{' '}
+            <strong className="font-semibold text-slate-800">Arda Taşkın</strong>. Tüm hakları
+            saklıdır.
           </span>
-          <div className="flex flex-wrap items-center justify-center gap-4 text-slate-300">
+          <div className="flex flex-wrap items-center justify-center gap-4">
             <a
               href="https://odtubilgisayarkocluk.org/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-amber-300 font-semibold transition-colors"
+              className="hover:text-slate-900 font-medium transition-colors"
             >
               Koçluk (odtubilgisayarkocluk.org)
             </a>
@@ -36,7 +42,7 @@ export default function Home() {
               href="https://odtubilgisayarkocluk.org/yks-kocluk.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-amber-300 transition-colors"
+              className="hover:text-slate-900 transition-colors"
             >
               YKS Koçluğu
             </a>
@@ -44,7 +50,7 @@ export default function Home() {
               href="https://odtubilgisayarkocluk.org/lgs-kocluk.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-amber-300 transition-colors"
+              className="hover:text-slate-900 transition-colors"
             >
               LGS Koçluğu
             </a>
@@ -54,4 +60,3 @@ export default function Home() {
     </div>
   )
 }
-

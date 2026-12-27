@@ -1,157 +1,124 @@
 import Image from 'next/image'
 import { assetPath } from '@/lib/basePath'
 
-const PROJECT_IMAGE_SIZE = 80
-
 export default function Projects() {
   const projects = [
     {
       title: 'Soru Yazarlığı',
-      description: 'Lise dönemimde soru yazarlığı yaptım başta kendi oluşturduğum bir platformun websitesi içinde yayınlıyordum sorularımı youtube üzerinden de çözümlerini yapıyordum daha sonrasında bir öğretmenim vasıtası ile bazı büyük yayınevlerinde sorularım basıldı ve bir dönem soru yazarı bir hocamla sorular ürettik ve onun ürettiklerini düzeltme gözden geçirme işini üstlendim, aynı zamanda lise seviyesi yazılılar hazırlayıp dizgileyip bunları ücretsiz olarak paylaştım birçok okulda kullanıldılar.',
-      tags: [] as string[],
-      icon: '✍️',
+      description:
+        'Lise dönemimden bu yana soru yazarlığı yaptım; kendi platformumda ve YouTube üzerinde çözümler yayınladım. Sorularım bazı büyük yayınevlerinde basıldı ve ücretsiz paylaştığım yazılılar birçok okulda kullanıldı.',
+      tags: ['Soru Yazarlığı', 'Yazılı Hazırlama'],
       image: assetPath('/paper.png'),
-      showButton: true,
-      exampleLink: 'https://darajaokullari.blogspot.com/?m=1',
-      hideTags: true,
+      links: [{ label: 'Örnek Soruları Gör →', href: 'https://darajaokullari.blogspot.com/?m=1' }],
     },
     {
       title: 'Daraja Okulları',
-      description: 'Deprem sonrası dönemde ücretsiz olarak dersler hazırlayıp bunları Youtube üzerinden paylaştım kendim de bizzat aynı dönemde sınav öğrencisi olduğum için kendi üzerimden doğru ve etkili öğretim methotları üzerine çıkarımlar yapma fırsatı buldum ve pratiğin öğrenmede en büyük etkiye sahip olduğunu gözlemlememle birlikte bunu kullanarak hazırladığım materyaller ve verdiğim derslerle birçok öğrenciye fayda sağladım ve çok sayıda geri dönüş aldım.',
+      description:
+        'Deprem sonrası dönemde ücretsiz dersler hazırlayıp YouTube üzerinden paylaştım. Pratiğin öğrenmedeki etkisini merkeze alan materyallerle birçok öğrenciye ulaştım.',
       tags: ['Eğitim', 'YouTube', 'Ücretsiz İçerik'],
-      icon: '🎓',
       image: assetPath('/IMG_2755.png'),
-      showButtons: true,
-      buttons: [
-        { text: 'Platformun Web Sitesi', color: 'primary', link: '#' },
-        { text: 'Platformun YouTube Kanalı', color: 'red', link: '#' },
-      ],
+      links: [],
     },
     {
-      title: 'Tavsiye Videoları',
-      description: 'YKS, LGS ve MSÜ için birçok konuyu ele alıp öğrencileri bilgilendirdiğim bir video serisi başlattım ve yaklaşık 50.000 izlenmeyle birçok insana bu deneyimleri aktardım ve hala aktif olarak geri dönüşler almaktayım',
-      tags: ['Video', 'Eğitim', 'Tavsiye'],
-      icon: '🎥',
+      title: 'Tavsiye Videoları (50.000+ İzlenme)',
+      description:
+        'YKS, LGS ve MSÜ süreçlerine dair strateji ve deneyim paylaştığım video serisi 50.000 üzerinde izlenmeye ulaştı ve öğrencilerden hâlâ aktif geri dönüşler alıyor.',
+      tags: ['Video', 'Sınav Stratejisi'],
       image: assetPath('/Youtube_logo.png'),
-      highlightNumber: '50.000',
+      links: [],
     },
     {
       title: 'Bire bir Koçluk',
-      description: 'Sınav koçluğu ve mentorluk benim için titizlikle ele alınması gerekilen bir mevzu çünkü yanlış yönlendirme ve yaklaşım öğrencinin mental sağlığına ve akademik gidişatına büyük hasarlar verebilir. Öte yandan bugün çok sayıda "koçluk" verdiğini iddia eden insan var, başarılı bir öğrenci başarılı bir mentor,koç olmayabilir bu yüzden sınav sonucu iyi olması bir yana kişinin iletişim becerilerine ve meselenin bazı teknik yanlarına da hakimliğinin göz ardı edilmeden karar verilmesi gereklidir. Liseden beri alan seçimi, sınava nasıl çalışmalı veya tükenmişlikle nasıl başa çıkılır, ve motivasyon teknikleri gibi birçok konuda deneyimler kazandım ve birçok öğrencinin hayatına pozitif anlamda dokunma şansı elde ettim.',
-      tags: ['Koçluk', 'Mentorluk', 'Sınav Hazırlığı'],
-      icon: '🤝',
+      description:
+        'Sınav koçluğunu sadece program yazmak değil; doğru iletişim, tükenmişlik yönetimi ve sürdürülebilir çalışma alışkanlığı kazandırmak olarak görüyorum.',
+      tags: ['Koçluk', 'Mentorluk'],
       image: assetPath('/mentoring.png'),
-      showButton: false,
-      showButtons: true,
-      buttons: [
-        { text: 'Koçluk Sayfası →', color: 'primary', link: 'https://odtubilgisayarkocluk.org/' },
-      ],
+      links: [{ label: 'Koçluk Sayfası ↗', href: 'https://odtubilgisayarkocluk.org/' }],
     },
     {
       title: 'Arda Taşkın Akademi',
-      description: 'Öğrencilerin sınav hazırlık ve öğrenme süreçlerini çok daha verimli, planlı ve interaktif hale getirmek için geliştirdiğim kapsamlı dijital eğitim platformu projem. İçerisinde konu anlatımları, özel sorular, çalışma takibi ve rehberlik araçlarını bir arada sunacak olan bu platformun yakında demo sürümü yayında olacak!',
-      tags: ['Eğitim Platformu', 'Akademi', 'Yakında'],
-      icon: '❓',
+      description:
+        'Konu anlatımları, özgün sorular, çalışma takibi ve rehberlik araçlarını tek çatı altında toplayacak dijital eğitim platformu projem yakında yayında.',
+      tags: ['Eğitim Platformu', 'Yakında'],
       image: '',
-      showButton: false,
+      links: [],
     },
   ]
 
   return (
-    <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 bg-white">
-      <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Projelerim
+    <section id="projects" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-white scroll-mt-16">
+      <div className="max-w-6xl mx-auto">
+        <div className="max-w-xl mb-10">
+          <p className="text-xs font-semibold uppercase tracking-widest text-primary-600 mb-2">
+            Eğitim Deneyimi
+          </p>
+          <h2 className="text-3xl font-bold tracking-tight text-slate-900">
+            Eğitim Projelerim &amp; Çalışmalarım
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Öğrencilerimin başarısı için geliştirdiğim projeler
+          <p className="mt-2 text-sm sm:text-base text-slate-600">
+            Özel derslerin yanında içerik üretimi, soru yazarlığı ve eğitim girişimleriyle
+            öğrencilere destek oluyorum.
           </p>
         </div>
 
-        <div className="space-y-6">
-          {projects.map((project, index) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+          {projects.map((project) => (
             <div
-              key={index}
-              className="bg-gradient-to-br from-white to-blue-50 rounded-2xl shadow-lg p-6 md:p-8 hover:shadow-2xl transition-all border border-primary-100"
+              key={project.title}
+              className="rounded-2xl border border-slate-200/90 bg-white p-6 flex flex-col justify-between hover:border-slate-300 transition-colors"
             >
-              <div className="flex flex-col md:flex-row items-start gap-6">
-                <div
-                  className="flex-shrink-0 flex items-center justify-center rounded-xl overflow-hidden bg-white/50"
-                  style={{ width: PROJECT_IMAGE_SIZE, height: PROJECT_IMAGE_SIZE }}
-                >
-                  {project.image ? (
-                    <Image
-                      src={project.image}
-                      alt={project.title}
-                      width={PROJECT_IMAGE_SIZE}
-                      height={PROJECT_IMAGE_SIZE}
-                      className="object-contain"
-                    />
-                  ) : (
-                    <span className="text-5xl">{project.icon}</span>
-                  )}
-                </div>
-                <div className="flex-1">
-                  <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                    {project.title}
-                  </h3>
-                  <p className="text-gray-700 mb-4 leading-relaxed">
-                    {project.highlightNumber ? (
-                      <>
-                        {project.description.split(project.highlightNumber)[0]}
-                        <span className="font-bold text-primary-600 text-xl">
-                          {project.highlightNumber}
-                        </span>
-                        {project.description.split(project.highlightNumber)[1]}
-                      </>
+              <div>
+                <div className="flex items-start gap-4">
+                  <div className="h-12 w-12 rounded-xl border border-slate-100 bg-slate-50 flex-shrink-0 flex items-center justify-center overflow-hidden p-1.5">
+                    {project.image ? (
+                      <Image
+                        src={project.image}
+                        alt={project.title}
+                        width={40}
+                        height={40}
+                        className="object-contain"
+                      />
                     ) : (
-                      project.description
+                      <span className="text-base font-bold text-primary-600">AT</span>
                     )}
-                  </p>
-                  {project.showButton && (
-                    <div className="mb-3">
-                      <a
-                        href={project.exampleLink || '#'}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-block bg-primary-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-primary-700 transition-colors"
-                      >
-                        Örnek Soruları Gör
-                      </a>
+                  </div>
+                  <div className="min-w-0">
+                    <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                      {project.title}
+                    </h3>
+                    <div className="mt-1.5 flex flex-wrap gap-1.5">
+                      {project.tags.map((tag) => (
+                        <span
+                          key={tag}
+                          className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600"
+                        >
+                          {tag}
+                        </span>
+                      ))}
                     </div>
-                  )}
-                  {project.showButton && (
-                    <p className="text-xs text-gray-500 italic mb-4">
-                      *telif sorunları nedeniyle yayınevlerine verdiğim soruları buraya koyamamış bulunmaktayım
-                    </p>
-                  )}
-                  {project.showButtons && project.buttons && (
-                    <div className="mb-3 flex flex-wrap gap-3">
-                      {project.buttons.map((button, btnIndex) => {
-                        const isExternal = button.link.startsWith('http')
-                        return (
-                          <a
-                            key={btnIndex}
-                            href={button.link}
-                            target={isExternal ? '_blank' : undefined}
-                            rel={isExternal ? 'noopener noreferrer' : undefined}
-                            className={`px-6 py-2 rounded-lg font-semibold transition-colors ${
-                              button.color === 'primary'
-                                ? 'bg-primary-600 text-white hover:bg-primary-700'
-                                : button.color === 'red'
-                                ? 'bg-red-600 text-white hover:bg-red-700'
-                                : 'bg-gray-600 text-white hover:bg-gray-700'
-                            }`}
-                          >
-                            {button.text}
-                          </a>
-                        )
-                      })}
-                    </div>
-                  )}
+                  </div>
                 </div>
+
+                <p className="mt-4 text-sm text-slate-600 leading-relaxed">
+                  {project.description}
+                </p>
               </div>
+
+              {project.links.length > 0 && (
+                <div className="mt-4 pt-4 border-t border-slate-100 flex flex-wrap gap-3">
+                  {project.links.map((link) => (
+                    <a
+                      key={link.label}
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-xs sm:text-sm font-semibold text-primary-600 hover:text-primary-700"
+                    >
+                      {link.label}
+                    </a>
+                  ))}
+                </div>
+              )}
             </div>
           ))}
         </div>
@@ -159,4 +126,3 @@ export default function Projects() {
     </section>
   )
 }
-

@@ -5,56 +5,50 @@ export default function VolunteerWork() {
   const volunteerWorks = [
     {
       title: 'Toplum Gönüllüleri Vakfı (TOG)',
-      period: 'Mayıs 2024 - Mart 2025',
-      description: 'Çevreyi, hayvanları koruma ve eğitim, insan hakları konularında gönüllü desteği verdim',
+      period: 'Mayıs 2024 – Mart 2025',
+      description:
+        'Çevre, hayvan hakları, eğitim ve insan hakları alanlarında aktif gönüllü çalışmalarda yer aldım.',
       logo: '/tog.png',
     },
     {
       title: 'Ankara Gönüllü Takımı',
-      period: 'Aralık 2023 - ...',
-      description: 'Sosyoekonomik imkanları daha kısıtlı bölgelerdeki çocuklarla atölyeler ve eğitimler yapıp onların kişisel gelişimine katkıda bulunuyorum ayrıca günlük hayattaki sorunlarının çözümüne ilişkin destek sağlıyorum',
+      period: 'Aralık 2023 – Devam ediyor',
+      description:
+        'Sosyoekonomik imkanları kısıtlı bölgelerdeki çocuklarla atölye ve eğitim çalışmaları düzenleyerek kişisel gelişimlerine destek oluyorum.',
       logo: '/agt.png',
     },
   ]
 
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-orange-50 to-accent-50">
-      <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+    <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 bg-slate-50/70 border-t border-slate-200/70">
+      <div className="max-w-6xl mx-auto">
+        <div className="max-w-xl mb-8">
+          <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-1.5">
+            Sosyal Sorumluluk
+          </p>
+          <h2 className="text-2xl font-bold tracking-tight text-slate-900">
             Gönüllü Çalışmalarım
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            Eğitime katkı sağlamak için yaptığım gönüllü işler
-          </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
-          {volunteerWorks.map((work, index) => (
+        <div className="grid md:grid-cols-2 gap-5">
+          {volunteerWorks.map((work) => (
             <div
-              key={index}
-              className="bg-white rounded-2xl shadow-lg p-8 hover:shadow-2xl transition-all transform hover:-translate-y-2"
+              key={work.title}
+              className="rounded-2xl border border-slate-200/90 bg-white p-6 flex items-start gap-4"
             >
-              <div className="flex flex-col items-start gap-4">
-                <div className="flex items-center gap-4 w-full">
-                  <div className="relative w-20 h-20 flex-shrink-0">
-                    <Image
-                      src={assetPath(work.logo)}
-                      alt={work.title}
-                      fill
-                      className="object-contain"
-                    />
-                  </div>
-                  <div className="flex-1">
-                    <h3 className="text-2xl font-bold text-gray-900 mb-1">
-                      {work.title}
-                    </h3>
-                    <p className="text-sm text-gray-500 font-medium">
-                      {work.period}
-                    </p>
-                  </div>
-                </div>
-                <p className="text-gray-700 leading-relaxed">
+              <div className="relative h-14 w-14 flex-shrink-0 rounded-xl border border-slate-100 bg-white p-1.5">
+                <Image
+                  src={assetPath(work.logo)}
+                  alt={work.title}
+                  fill
+                  className="object-contain p-1"
+                />
+              </div>
+              <div className="min-w-0">
+                <h3 className="text-base font-bold text-slate-900">{work.title}</h3>
+                <p className="text-xs font-medium text-slate-400 mt-0.5">{work.period}</p>
+                <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
                   {work.description}
                 </p>
               </div>
@@ -65,4 +59,3 @@ export default function VolunteerWork() {
     </section>
   )
 }
-

@@ -1,39 +1,44 @@
-export default function Achievements() {
-  return (
-    <section id="contact" className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-primary-600 via-primary-500 to-accent-500">
-      <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-12">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-            İletişim
-          </h2>
-          <p className="text-xl text-white/90 max-w-2xl mx-auto">
-            Eğitim hizmetlerim hakkında daha fazla bilgi almak veya randevu oluşturmak için benimle iletişime geçebilirsiniz.
-          </p>
-        </div>
+import { buildWhatsAppUrl } from '@/lib/pricingConfig'
 
-        <div className="flex justify-center">
-          <a
-            href="https://wa.me/905528276002"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group relative bg-gradient-to-r from-green-500 to-green-600 text-white px-10 py-5 rounded-2xl font-bold text-lg shadow-2xl hover:shadow-green-500/50 transition-all duration-300 transform hover:scale-105 hover:from-green-600 hover:to-green-700 flex items-center gap-4"
-          >
-            <div className="text-4xl animate-pulse group-hover:animate-none">
-              💬
-            </div>
-            <div className="flex flex-col items-start">
-              <span className="text-2xl">WhatsApp ile Sohbet Et</span>
-              <span className="text-sm font-normal text-green-100 opacity-90">
-                Hemen mesaj gönder, hızlıca yanıtlayayım
-              </span>
-            </div>
-            <div className="absolute -top-2 -right-2 w-6 h-6 bg-white rounded-full flex items-center justify-center">
-              <span className="text-green-600 text-xs font-bold">→</span>
-            </div>
-          </a>
+export default function Achievements() {
+  const waHref = buildWhatsAppUrl(
+    'Merhaba Arda Hocam, özel ders ve ilk tanışma dersi hakkında bilgi almak istiyorum.'
+  )
+
+  return (
+    <section id="contact" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-white scroll-mt-16">
+      <div className="max-w-4xl mx-auto">
+        <div className="rounded-3xl bg-slate-900 px-6 py-12 sm:px-12 sm:py-14 text-center text-white shadow-[0_18px_48px_rgba(15,23,42,0.14)]">
+          <p className="text-xs font-semibold uppercase tracking-widest text-amber-300 mb-3">
+            Hemen Başlayalım
+          </p>
+          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight">
+            Aklındaki Soruları Sor veya İlk Dersi Planla
+          </h2>
+          <p className="mt-3 text-sm sm:text-base text-slate-300 max-w-xl mx-auto leading-relaxed">
+            Sınıf seviyesi, uygun günler ve indirimli tanışma dersi için WhatsApp&apos;tan kısa bir
+            mesaj bırakman yeterli; aynı gün içinde dönüş yapıyorum.
+          </p>
+
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a
+              href={waHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-500 px-6 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-950 hover:bg-emerald-400 transition-colors"
+            >
+              <span>WhatsApp ile Mesaj Gönder</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a
+              href="#pricing"
+              className="w-full sm:w-auto inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-800/70 px-6 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-200 hover:bg-slate-800 transition-colors"
+            >
+              Paketlere Geri Dön
+            </a>
+          </div>
         </div>
       </div>
     </section>
   )
 }
-
