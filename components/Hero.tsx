@@ -1,11 +1,10 @@
 import { buildWhatsAppUrl } from '@/lib/pricingConfig'
 
 const SUBJECT_CHIPS = [
-  'Matematik',
-  'Fen Bilimleri',
-  'LGS Hazırlık',
-  '5–8. Sınıf',
-  'Yazılı Provası',
+  'Konu Anlatımı',
+  'Soru Çözümü',
+  'Yazılı Hazırlığı',
+  'Deneme Analizi',
 ]
 
 export default function Hero() {
