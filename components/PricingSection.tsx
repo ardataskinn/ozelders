@@ -312,20 +312,22 @@ export default function PricingSection() {
               Birebir Sınav Koçluğu
             </h3>
             <p className="mt-2 text-base sm:text-lg font-medium text-slate-600 leading-relaxed">
-              Sadece konu anlatımı değil, sınava hazırlanırken yanında bir yol arkadaşı arıyorsan;
-              haftalık program, deneme takibi ve sınav stratejisi için koçluk siteme göz atabilirsin.
+              Özel ders yerine çalışmalarını takip edecek, sana moral verecek birini arıyorsan
+              koçluk sayfama göz at.
             </p>
 
             <div className="mt-4 flex flex-wrap gap-2">
-              {['Haftalık program', 'Deneme takibi', 'Birebir görüşme'].map((item) => (
-                <span
-                  key={item}
-                  className="inline-flex items-center gap-1.5 rounded-full bg-white border border-orange-200/80 px-3.5 py-1 text-xs sm:text-sm font-bold text-slate-700"
-                >
-                  <span className="text-orange-500 font-extrabold">✓</span>
-                  {item}
-                </span>
-              ))}
+              {['Haftalık program', 'Deneme analizi', 'Günlük kontrol', 'Mental destek'].map(
+                (item) => (
+                  <span
+                    key={item}
+                    className="inline-flex items-center gap-1.5 rounded-full bg-white border border-orange-200/80 px-3.5 py-1 text-xs sm:text-sm font-bold text-slate-700"
+                  >
+                    <span className="text-orange-500 font-extrabold">✓</span>
+                    {item}
+                  </span>
+                )
+              )}
             </div>
           </div>
 
