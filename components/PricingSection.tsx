@@ -2,7 +2,6 @@
 
 import { useState } from 'react'
 import {
-  CONTACT,
   FIRST_LESSON_CAMPAIGN,
   LESSON_PACKAGES,
   buildWhatsAppUrl,
@@ -303,43 +302,90 @@ export default function PricingSection() {
           })}
         </div>
 
-        {/* Clean Coaching Banner (without redundant 'Nasıl Başlıyoruz' box) */}
-        <div className="mt-8 rounded-[28px] border-2 border-orange-200/70 bg-white/95 backdrop-blur-md p-6 sm:p-7 flex flex-col md:flex-row md:items-center justify-between gap-5">
-          <div className="max-w-2xl">
-            <span className="inline-block rounded-full bg-orange-100 text-orange-800 px-3 py-1 text-xs font-extrabold mb-2">
-              Sınav Koçluğu · odtubilgisayarkocluk.org
-            </span>
-            <h3 className="font-display text-2xl font-semibold text-slate-900">
-              YKS &amp; LGS Birebir Koçluk
-            </h3>
-            <p className="mt-1 text-base font-medium text-slate-600">
-              Haftalık program, deneme analizi ve takip için ayrı koçluk sayfamı inceleyebilirsin.
-            </p>
-          </div>
-          <div className="flex flex-wrap items-center gap-2.5 flex-shrink-0">
-            <a
-              href="https://odtubilgisayarkocluk.org/lgs-kocluk.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full border-2 border-slate-200 bg-white px-5 py-2.5 text-sm font-extrabold text-slate-800 hover:border-slate-300 transition-colors"
-            >
-              LGS Koçluğu ↗
-            </a>
-            <a
-              href="https://odtubilgisayarkocluk.org/yks-kocluk.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full bg-orange-500 px-5 py-2.5 text-sm font-extrabold text-white shadow-[0_3px_0_#c2410c] hover:bg-orange-400 active:translate-y-0.5 active:shadow-none transition-all"
-            >
-              YKS Koçluğu ↗
-            </a>
+        {/* Prominent Sınav Koçluğu Showcase */}
+        <div className="mt-10 rounded-[32px] border-2 border-orange-200/90 bg-gradient-to-br from-[#FFF9F2] via-white to-[#FFF4E6] p-7 sm:p-9 shadow-[0_14px_38px_rgba(249,115,22,0.08)]">
+          <div className="grid lg:grid-cols-12 gap-7 items-center">
+            {/* Left: Clear explanation of what Coaching is */}
+            <div className="lg:col-span-5">
+              <span className="inline-block rounded-full bg-orange-500 text-white px-3.5 py-1 text-xs font-extrabold mb-3">
+                Sınav Koçluğu · odtubilgisayarkocluk.org
+              </span>
+              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-slate-900 leading-tight">
+                YKS &amp; LGS Birebir Sınav Koçluğu
+              </h3>
+              <p className="mt-2.5 text-base font-medium text-slate-600 leading-relaxed">
+                Özel ders yerine tüm çalışma sürecini planlamak isteyen öğrenciler için haftalık
+                birebir takip, program ve mentorluk.
+              </p>
+
+              <div className="mt-4 flex flex-wrap gap-2">
+                {[
+                  'Haftalık kişisel program',
+                  'Deneme & net analizi',
+                  'Stres yönetimi',
+                  'Birebir haftalık görüşme',
+                ].map((item) => (
+                  <span
+                    key={item}
+                    className="inline-flex items-center gap-1.5 rounded-full bg-white border border-orange-200/80 px-3 py-1 text-xs sm:text-sm font-bold text-slate-700"
+                  >
+                    <span className="text-orange-500 font-extrabold">✓</span>
+                    {item}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            {/* Right: 2 Dedicated Coaching Cards (LGS & YKS) */}
+            <div className="lg:col-span-7 grid sm:grid-cols-2 gap-4">
+              <a
+                href="https://odtubilgisayarkocluk.org/lgs-kocluk.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group rounded-[24px] border-2 border-orange-200/80 bg-white p-6 flex flex-col justify-between hover:border-orange-400 hover:-translate-y-0.5 transition-all shadow-sm"
+              >
+                <div>
+                  <span className="inline-block rounded-full bg-amber-100 text-amber-900 px-3 py-0.5 text-xs font-extrabold">
+                    8. Sınıf
+                  </span>
+                  <h4 className="mt-3 font-display text-xl sm:text-2xl font-semibold text-slate-900">
+                    LGS Koçluğu
+                  </h4>
+                  <p className="mt-1.5 text-sm sm:text-base font-medium text-slate-600 leading-relaxed">
+                    Haftalık çalışma planı, konu ve deneme analizi, sınav kaygısıyla başa çıkma.
+                  </p>
+                </div>
+                <span className="mt-5 inline-flex items-center gap-1.5 text-sm sm:text-base font-extrabold text-orange-600 group-hover:text-orange-700">
+                  <span>Detayları İncele</span>
+                  <span aria-hidden="true">↗</span>
+                </span>
+              </a>
+
+              <a
+                href="https://odtubilgisayarkocluk.org/yks-kocluk.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group rounded-[24px] border-2 border-slate-900 bg-slate-900 text-white p-6 flex flex-col justify-between hover:bg-slate-800 hover:-translate-y-0.5 transition-all shadow-md"
+              >
+                <div>
+                  <span className="inline-block rounded-full bg-orange-500 text-white px-3 py-0.5 text-xs font-extrabold">
+                    TYT &amp; AYT
+                  </span>
+                  <h4 className="mt-3 font-display text-xl sm:text-2xl font-semibold text-white">
+                    YKS Koçluğu
+                  </h4>
+                  <p className="mt-1.5 text-sm sm:text-base font-medium text-slate-300 leading-relaxed">
+                    Sınav stratejileri, ders–sosyal hayat dengesi, deneme analizi ve haftalık takip.
+                  </p>
+                </div>
+                <span className="mt-5 inline-flex items-center gap-1.5 text-sm sm:text-base font-extrabold text-amber-300 group-hover:text-amber-200">
+                  <span>Detayları İncele</span>
+                  <span aria-hidden="true">↗</span>
+                </span>
+              </a>
+            </div>
           </div>
         </div>
-
-        {/* 1-line clean location note */}
-        <p className="mt-5 text-center text-xs sm:text-sm font-bold text-slate-500">
-          {CONTACT.locationShort}
-        </p>
       </div>
     </section>
   )

@@ -2,8 +2,6 @@ export type LessonMode = 'online' | 'inPerson'
 
 export const CONTACT = {
   whatsappNumber: '905528276002',
-  locationShort:
-    'Okul döneminde Ankara Çankaya (yüz yüze ulaşım bana ait) · Yazın Ankara & Mersin · Online her yerden.',
 }
 
 export function buildWhatsAppUrl(message: string): string {
