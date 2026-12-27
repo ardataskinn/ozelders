@@ -14,19 +14,19 @@ export default function VolunteerWork() {
       title: 'Ankara Gönüllü Takımı',
       period: 'Aralık 2023 – Devam ediyor',
       description:
-        'Sosyoekonomik imkanları kısıtlı bölgelerdeki çocuklarla atölye ve eğitim çalışmaları düzenleyerek kişisel gelişimlerine destek oluyorum.',
+        'Sosyoekonomik imkanları kısıtlı bölgelerdeki çocuklarla düzenli atölye ve eğitim çalışmaları düzenleyerek gelişimlerine destek oluyorum.',
       logo: '/agt.png',
     },
   ]
 
   return (
-    <section className="py-14 sm:py-16 px-4 sm:px-6 lg:px-8 bg-slate-50/70 border-t border-slate-200/70">
+    <section id="volunteer" className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-20">
       <div className="max-w-6xl mx-auto">
-        <div className="max-w-xl mb-8">
-          <p className="text-xs font-semibold uppercase tracking-widest text-slate-400 mb-1.5">
+        <div className="text-center max-w-xl mx-auto mb-10">
+          <span className="inline-block rounded-full bg-orange-100 text-orange-800 px-4 py-1 text-sm font-extrabold mb-2.5">
             Sosyal Sorumluluk
-          </p>
-          <h2 className="text-2xl font-bold tracking-tight text-slate-900">
+          </span>
+          <h2 className="font-display text-3xl sm:text-5xl font-semibold text-slate-900">
             Gönüllü Çalışmalarım
           </h2>
         </div>
@@ -35,9 +35,9 @@ export default function VolunteerWork() {
           {volunteerWorks.map((work) => (
             <div
               key={work.title}
-              className="rounded-2xl border border-slate-200/90 bg-white p-6 flex items-start gap-4"
+              className="rounded-[26px] border-2 border-amber-200/70 bg-gradient-to-br from-[#FFFDF7] to-white p-6 sm:p-7 flex items-start gap-4 shadow-[0_6px_20px_rgba(15,23,42,0.03)]"
             >
-              <div className="relative h-14 w-14 flex-shrink-0 rounded-xl border border-slate-100 bg-white p-1.5">
+              <div className="relative h-14 w-14 flex-shrink-0 rounded-2xl border-2 border-amber-100 bg-white p-1.5">
                 <Image
                   src={assetPath(work.logo)}
                   alt={work.title}
@@ -46,9 +46,11 @@ export default function VolunteerWork() {
                 />
               </div>
               <div className="min-w-0">
-                <h3 className="text-base font-bold text-slate-900">{work.title}</h3>
-                <p className="text-xs font-medium text-slate-400 mt-0.5">{work.period}</p>
-                <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                <h3 className="font-display text-xl font-semibold text-slate-900">
+                  {work.title}
+                </h3>
+                <p className="text-xs sm:text-sm font-bold text-slate-400 mt-0.5">{work.period}</p>
+                <p className="mt-2 text-sm sm:text-base font-medium text-slate-600 leading-relaxed">
                   {work.description}
                 </p>
               </div>

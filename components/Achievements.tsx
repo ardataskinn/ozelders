@@ -19,6 +19,9 @@ export default function Achievements() {
           />
 
           <div className="relative">
+            <span className="inline-block rounded-full bg-white/15 border border-white/20 px-4 py-1 text-sm font-extrabold text-amber-200 mb-3.5">
+              Ulaş Bana
+            </span>
             <h2 className="font-display text-3xl sm:text-5xl font-semibold leading-tight">
               İlk Tanışma Dersi İçin Hemen Yaz
             </h2>

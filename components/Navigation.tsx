@@ -6,9 +6,10 @@ import { assetPath } from '@/lib/basePath'
 import { buildWhatsAppUrl } from '@/lib/pricingConfig'
 
 const NAV_ITEMS = [
+  { id: 'about', label: 'Hakkımda' },
   { id: 'pricing', label: 'Fiyatlar' },
   { id: 'results', label: 'Sonuçlar' },
-  { id: 'about', label: 'Hakkımda' },
+  { id: 'projects', label: 'Projeler' },
   { id: 'faq', label: 'SSS' },
 ]
 
@@ -23,7 +24,7 @@ export default function Navigation() {
 
       const scrollPosition = window.scrollY + 160
       if (window.scrollY < 100) {
-        setActiveSection('')
+        setActiveSection('about')
         return
       }
 
@@ -100,7 +101,7 @@ export default function Navigation() {
             </div>
           </button>
 
-          {/* Center: 4 crisp pill links */}
+          {/* Center: Ordered pill links */}
           <div className="hidden md:flex items-center gap-1 rounded-full bg-slate-100/80 p-1">
             {NAV_ITEMS.map((item) => {
               const isActive = activeSection === item.id
@@ -109,7 +110,7 @@ export default function Navigation() {
                   key={item.id}
                   type="button"
                   onClick={() => scrollToSection(item.id)}
-                  className={`px-4 py-1.5 rounded-full text-[14.5px] font-bold transition-all ${
+                  className={`px-3.5 py-1.5 rounded-full text-[14px] font-bold transition-all ${
                     isActive
                       ? 'bg-white text-teal-700 shadow-sm'
                       : 'text-slate-600 hover:text-slate-900'
@@ -137,7 +138,7 @@ export default function Navigation() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-5 py-2 rounded-full text-[14.5px] font-extrabold bg-teal-600 text-white shadow-[0_3px_0_#115e59] hover:bg-teal-500 active:translate-y-0.5 active:shadow-none transition-all"
             >
-              <span>WhatsApp</span>
+              <span>Ulaş Bana</span>
             </a>
           </div>
 
@@ -149,7 +150,7 @@ export default function Navigation() {
               rel="noopener noreferrer"
               className="px-3.5 py-2 rounded-full text-xs font-extrabold bg-teal-600 text-white shadow-[0_2px_0_#115e59]"
             >
-              WhatsApp
+              Ulaş Bana
             </a>
             <button
               type="button"

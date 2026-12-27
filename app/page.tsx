@@ -2,9 +2,9 @@ import Navigation from '@/components/Navigation'
 import Hero from '@/components/Hero'
 import PricingSection from '@/components/PricingSection'
 import ExamResults from '@/components/ExamResults'
-import About from '@/components/About'
-import FaqSection from '@/components/FaqSection'
 import Projects from '@/components/Projects'
+import VolunteerWork from '@/components/VolunteerWork'
+import FaqSection from '@/components/FaqSection'
 import Achievements from '@/components/Achievements'
 
 export default function Home() {
@@ -15,9 +15,9 @@ export default function Home() {
         <Hero />
         <PricingSection />
         <ExamResults />
-        <About />
-        <FaqSection />
         <Projects />
+        <VolunteerWork />
+        <FaqSection />
         <Achievements />
       </main>
       <footer className="w-full border-t border-slate-100 bg-white">
@@ -32,7 +32,7 @@ export default function Home() {
               href="https://odtubilgisayarkocluk.org/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-primary-600 transition-colors"
+              className="hover:text-teal-600 transition-colors"
             >
               odtubilgisayarkocluk.org
             </a>
@@ -40,7 +40,7 @@ export default function Home() {
               href="https://odtubilgisayarkocluk.org/yks-kocluk.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-primary-600 transition-colors"
+              className="hover:text-teal-600 transition-colors"
             >
               YKS Koçluğu
             </a>
@@ -48,7 +48,7 @@ export default function Home() {
               href="https://odtubilgisayarkocluk.org/lgs-kocluk.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-primary-600 transition-colors"
+              className="hover:text-teal-600 transition-colors"
             >
               LGS Koçluğu
             </a>
