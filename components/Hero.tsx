@@ -52,9 +52,9 @@ export default function Hero() {
 
         {/* Punchy big rounded headline + hand-drawn warm highlighter sweep */}
         <h1 className="font-display text-4xl sm:text-6xl font-semibold tracking-tight text-slate-900 leading-[1.12] text-balance">
-          Dersleri gözünde büyütme,{' '}
+          LGS ve Ortaokul{' '}
           <span className="relative inline-block text-teal-600">
-            <span className="relative z-10">birlikte çözelim.</span>
+            <span className="relative z-10">Birebir Özel Ders</span>
             <svg
               aria-hidden="true"
               viewBox="0 0 290 22"
@@ -73,7 +73,7 @@ export default function Hero() {
         </h1>
 
         <p className="mt-5 text-lg sm:text-xl font-medium text-slate-600 max-w-xl mx-auto leading-relaxed">
-          LGS ve ortaokul için sabırlı, ezbersiz birebir Matematik &amp; Fen özel dersleri.
+          ODTÜ Bilgisayar Mühendisliği derece öğrencisinden özel ders.
         </p>
 
         {/* Compact subject chips from v4 */}
