@@ -9,51 +9,45 @@ export default function FaqSection() {
   return (
     <section
       id="faq"
-      className="py-16 sm:py-20 px-5 sm:px-8 bg-[#FBF8F3] border-y border-[#EFE6DA] scroll-mt-20"
+      className="py-20 sm:py-24 px-5 sm:px-8 bg-[#FAFBFD] border-y border-slate-200/70 scroll-mt-20"
     >
       <div className="max-w-3xl mx-auto">
-        <div className="text-center mb-9">
-          <span className="inline-block rounded-full bg-[#FBF0E4] border border-[#EDD8BE] text-[#9A421D] px-4 py-1 text-sm font-bold mb-2.5">
+        <div className="text-center mb-10">
+          <span className="inline-block rounded-full bg-white border border-slate-200/80 text-[#525EC4] px-4 py-1 text-sm font-bold mb-2.5">
             Merak Edilenler
           </span>
-          <h2 className="font-display text-3xl sm:text-5xl font-semibold text-[#2A1E17]">
+          <h2 className="font-display text-3xl sm:text-5xl font-semibold text-[#1E2433]">
             Sıkça Sorulanlar
           </h2>
         </div>
 
-        <div className="space-y-3">
+        {/* Ş6: Clean hairline-divided accordion */}
+        <div className="rounded-[28px] border border-slate-200/75 bg-white/80 backdrop-blur-xl divide-y divide-slate-200/70 overflow-hidden">
           {FAQ_ITEMS.map((item, idx) => {
             const isOpen = openIndex === idx
             return (
-              <div
-                key={item.question}
-                className={`rounded-[26px] border bg-white overflow-hidden transition-all ${
-                  isOpen
-                    ? 'border-[#E5C6A4] shadow-[0_10px_28px_rgba(42,30,23,0.06)]'
-                    : 'border-[#EAE0D5] shadow-sm hover:border-[#DEC9B3]'
-                }`}
-              >
+              <div key={item.question}>
                 <button
                   type="button"
                   onClick={() => setOpenIndex(isOpen ? null : idx)}
                   aria-expanded={isOpen}
-                  className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
+                  className="w-full flex items-center justify-between gap-4 px-6 sm:px-7 py-5 text-left hover:bg-[#FAFBFD]/70 transition-colors"
                 >
-                  <span className="font-display text-lg sm:text-xl font-medium text-[#2A1E17]">
+                  <span className="font-display text-lg sm:text-xl font-medium text-[#1E2433]">
                     {item.question}
                   </span>
                   <span
-                    className={`flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full text-xl font-bold transition-all ${
+                    className={`flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full text-lg font-bold transition-all ${
                       isOpen
-                        ? 'bg-[#B84A27] text-white rotate-45'
-                        : 'bg-[#F6F1EA] text-[#2A1E17]'
+                        ? 'bg-[#525EC4] text-white rotate-45'
+                        : 'bg-[#F3F5FC] text-[#525EC4]'
                     }`}
                   >
                     +
                   </span>
                 </button>
                 {isOpen && (
-                  <div className="px-6 pb-5 text-base sm:text-lg font-medium text-[#6B5A4E] leading-relaxed border-t border-[#F2EBE2] pt-3.5">
+                  <div className="px-6 sm:px-7 pb-6 text-base sm:text-lg font-medium text-slate-500 leading-relaxed">
                     {item.answer}
                   </div>
                 )}

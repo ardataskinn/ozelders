@@ -7,28 +7,47 @@ html {
 }
 
 body {
-  color: #0f172a;
+  color: #1e2433;
   background-color: #ffffff;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Ş2: Delicate math-notebook square grid */
+.bg-math-grid {
+  background-image:
+    linear-gradient(to right, rgba(99, 102, 241, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.065) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Ş3: Gentle ambient pastel cloud drift */
 @keyframes floatSlow {
   0%,
   100% {
-    transform: translateY(0px) rotate(0deg);
+    transform: translateY(0px) translateX(0px);
   }
   50% {
-    transform: translateY(-7px) rotate(3deg);
+    transform: translateY(-10px) translateX(6px);
+  }
+}
+
+@keyframes floatSlowReverse {
+  0%,
+  100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  50% {
+    transform: translateY(10px) translateX(-8px);
   }
 }
 
 .animate-float-slow {
-  animation: floatSlow 6s ease-in-out infinite;
+  animation: floatSlow 9s ease-in-out infinite;
 }
 
 .animate-float-slow-delayed {
-  animation: floatSlow 7.5s ease-in-out 1.4s infinite;
+  animation: floatSlowReverse 11s ease-in-out 1.2s infinite;
 }
 
 @layer utilities {
