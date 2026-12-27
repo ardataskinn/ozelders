@@ -9,11 +9,11 @@ export default function FaqSection() {
   return (
     <section
       id="faq"
-      className="py-16 sm:py-20 px-5 sm:px-8 bg-slate-50/80 border-y border-slate-100 scroll-mt-16"
+      className="py-16 sm:py-24 px-5 sm:px-8 bg-[#F6F8FF] border-y-2 border-indigo-100/70 scroll-mt-20"
     >
       <div className="max-w-3xl mx-auto">
         <div className="text-center mb-10">
-          <span className="inline-block rounded-full bg-blue-100 text-blue-800 px-4 py-1.5 text-sm font-bold mb-3">
+          <span className="inline-block rounded-full bg-indigo-100 text-indigo-700 px-4 py-1.5 text-sm font-extrabold mb-3">
             Aklına Takılanlar
           </span>
           <h2 className="font-display text-3xl sm:text-5xl font-semibold text-slate-900">
@@ -27,8 +27,10 @@ export default function FaqSection() {
             return (
               <div
                 key={item.question}
-                className={`rounded-3xl border-2 bg-white overflow-hidden transition-colors ${
-                  isOpen ? 'border-primary-200 shadow-sm' : 'border-slate-200/80'
+                className={`rounded-[26px] border-2 bg-white overflow-hidden transition-all ${
+                  isOpen
+                    ? 'border-indigo-300 shadow-[0_10px_28px_rgba(79,70,229,0.08)]'
+                    : 'border-white shadow-sm hover:border-indigo-100'
                 }`}
               >
                 <button
@@ -43,8 +45,8 @@ export default function FaqSection() {
                   <span
                     className={`flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full text-xl font-bold transition-all ${
                       isOpen
-                        ? 'bg-primary-600 text-white rotate-45'
-                        : 'bg-slate-100 text-slate-600'
+                        ? 'bg-indigo-600 text-white rotate-45'
+                        : 'bg-indigo-50 text-indigo-600'
                     }`}
                   >
                     +

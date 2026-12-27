@@ -13,6 +13,24 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(3deg);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-float-slow-delayed {
+  animation: floatSlow 7.5s ease-in-out 1.4s infinite;
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
