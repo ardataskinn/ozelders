@@ -10,27 +10,23 @@ export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(message)}`
 }
 
-/**
- * NOT: Aşağıdaki fiyatlar örnek başlangıç değerleridir.
- * İstediğin zaman sadece bu dosyadaki rakamları ve metinleri güncelleyebilirsin.
- */
 export const FIRST_LESSON_CAMPAIGN = {
   badge: 'İlk Derse Özel',
-  title: 'Tanışma & Seviye Dersi',
+  title: 'Tanışma & Seviye Tespit Dersi',
   subtitle:
     'Önce tek ders yapalım, anlatımımı görün. Beğenmezseniz devam zorunluluğu yok.',
   duration: '50 dk',
   highlights: ['Seviye tespiti', 'Çalışma önerisi', 'Veli geri bildirimi'],
   pricing: {
     online: {
-      price: '450 ₺',
-      originalPrice: '900 ₺',
+      price: '500 ₺',
+      originalPrice: '1.000 ₺',
       discountLabel: '%50 İndirim',
     },
     inPerson: {
-      price: '650 ₺',
-      originalPrice: '1.200 ₺',
-      discountLabel: 'Tanışma Fiyatı',
+      price: '500 ₺',
+      originalPrice: '1.000 ₺',
+      discountLabel: '%50 İndirim',
     },
   },
 }
@@ -61,14 +57,14 @@ export const LESSON_PACKAGES: LessonPackage[] = [
     name: 'Tek Ders',
     tagline: 'Yazılı öncesi prova veya tek konu desteği.',
     lessonCountLabel: '1 Ders',
-    durationPerLesson: '60 dk',
+    durationPerLesson: '50 dk',
     pricing: {
       online: {
-        total: '900 ₺',
+        total: '1.000 ₺',
         perLesson: 'Taahhütsüz tek ders',
       },
       inPerson: {
-        total: '1.200 ₺',
+        total: '1.000 ₺',
         perLesson: 'Ankara ulaşım dahil',
       },
     },
@@ -86,16 +82,16 @@ export const LESSON_PACKAGES: LessonPackage[] = [
     badge: 'En Çok Seçilen',
     highlighted: true,
     lessonCountLabel: 'Haftada 1 · 4 Ders',
-    durationPerLesson: '60 dk',
+    durationPerLesson: '50 dk',
     pricing: {
       online: {
-        total: '3.200 ₺',
-        perLesson: '800 ₺ / ders',
+        total: '3.600 ₺',
+        perLesson: '900 ₺ / ders',
         savingsNote: '400 ₺ avantaj',
       },
       inPerson: {
-        total: '4.400 ₺',
-        perLesson: '1.100 ₺ / ders',
+        total: '3.600 ₺',
+        perLesson: '900 ₺ / ders',
         savingsNote: '400 ₺ avantaj',
       },
     },
@@ -113,17 +109,17 @@ export const LESSON_PACKAGES: LessonPackage[] = [
     tagline: 'Haftada 2 dersle hızlı net artışı.',
     badge: 'Yoğun Tempo',
     lessonCountLabel: 'Haftada 2 · 8 Ders',
-    durationPerLesson: '60 dk',
+    durationPerLesson: '50 dk',
     pricing: {
       online: {
-        total: '6.000 ₺',
-        perLesson: '750 ₺ / ders',
-        savingsNote: '1.200 ₺ avantaj',
+        total: '7.000 ₺',
+        perLesson: '875 ₺ / ders',
+        savingsNote: '1.000 ₺ avantaj',
       },
       inPerson: {
-        total: '8.400 ₺',
-        perLesson: '1.050 ₺ / ders',
-        savingsNote: '1.200 ₺ avantaj',
+        total: '7.000 ₺',
+        perLesson: '875 ₺ / ders',
+        savingsNote: '1.000 ₺ avantaj',
       },
     },
     features: [
