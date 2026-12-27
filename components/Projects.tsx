@@ -6,10 +6,10 @@ export default function Projects() {
     {
       title: 'Soru Yazarlığı',
       description:
-        'Lise dönemimden bu yana soru yazarlığı yaptım; kendi platformumda ve YouTube üzerinde çözümler yayınladım. Sorularım bazı büyük yayınevlerinde basıldı ve ücretsiz paylaştığım yazılılar birçok okulda kullanıldı.',
+        'Lise dönemimden bu yana özgün sorular hazırlayıp YouTube üzerinden çözümlerini paylaştım. Sorularım büyük yayınevlerinde basıldı ve ücretsiz paylaştığım yazılılar birçok okulda kullanıldı.',
       tags: ['Soru Yazarlığı', 'Yazılı Hazırlama'],
       image: assetPath('/paper.png'),
-      links: [{ label: 'Örnek Soruları Gör →', href: 'https://darajaokullari.blogspot.com/?m=1' }],
+      link: { label: 'Örnek Soruları Gör →', href: 'https://darajaokullari.blogspot.com/?m=1' },
     },
     {
       title: 'Daraja Okulları',
@@ -17,15 +17,15 @@ export default function Projects() {
         'Deprem sonrası dönemde ücretsiz dersler hazırlayıp YouTube üzerinden paylaştım. Pratiğin öğrenmedeki etkisini merkeze alan materyallerle birçok öğrenciye ulaştım.',
       tags: ['Eğitim', 'YouTube', 'Ücretsiz İçerik'],
       image: assetPath('/IMG_2755.png'),
-      links: [],
+      link: null,
     },
     {
-      title: 'Tavsiye Videoları (50.000+ İzlenme)',
+      title: 'Tavsiye Videoları (50.000+)',
       description:
-        'YKS, LGS ve MSÜ süreçlerine dair strateji ve deneyim paylaştığım video serisi 50.000 üzerinde izlenmeye ulaştı ve öğrencilerden hâlâ aktif geri dönüşler alıyor.',
+        'YKS, LGS ve MSÜ süreçlerine dair strateji ve deneyim paylaştığım video serisi 50.000 üzerinde izlenmeye ulaştı ve hâlâ aktif geri dönüşler alıyor.',
       tags: ['Video', 'Sınav Stratejisi'],
       image: assetPath('/Youtube_logo.png'),
-      links: [],
+      link: null,
     },
     {
       title: 'Bire bir Koçluk',
@@ -33,7 +33,7 @@ export default function Projects() {
         'Sınav koçluğunu sadece program yazmak değil; doğru iletişim, tükenmişlik yönetimi ve sürdürülebilir çalışma alışkanlığı kazandırmak olarak görüyorum.',
       tags: ['Koçluk', 'Mentorluk'],
       image: assetPath('/mentoring.png'),
-      links: [{ label: 'Koçluk Sayfası ↗', href: 'https://odtubilgisayarkocluk.org/' }],
+      link: { label: 'Koçluk Sayfası ↗', href: 'https://odtubilgisayarkocluk.org/' },
     },
     {
       title: 'Arda Taşkın Akademi',
@@ -41,56 +41,71 @@ export default function Projects() {
         'Konu anlatımları, özgün sorular, çalışma takibi ve rehberlik araçlarını tek çatı altında toplayacak dijital eğitim platformu projem yakında yayında.',
       tags: ['Eğitim Platformu', 'Yakında'],
       image: '',
-      links: [],
+      link: null,
+    },
+  ]
+
+  const volunteerWorks = [
+    {
+      title: 'Toplum Gönüllüleri Vakfı (TOG)',
+      period: 'Mayıs 2024 – Mart 2025',
+      description:
+        'Çevre, hayvan hakları, eğitim ve insan hakları alanlarında aktif gönüllü çalışmalarda yer aldım.',
+      logo: '/tog.png',
+    },
+    {
+      title: 'Ankara Gönüllü Takımı',
+      period: 'Aralık 2023 – Devam ediyor',
+      description:
+        'Sosyoekonomik imkanları kısıtlı bölgelerdeki çocuklarla atölye ve eğitim çalışmaları düzenleyerek gelişimlerine destek oluyorum.',
+      logo: '/agt.png',
     },
   ]
 
   return (
-    <section id="projects" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-white scroll-mt-16">
+    <section id="projects" className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-16">
       <div className="max-w-6xl mx-auto">
-        <div className="max-w-xl mb-10">
-          <p className="text-xs font-semibold uppercase tracking-widest text-primary-600 mb-2">
-            Eğitim Deneyimi
-          </p>
-          <h2 className="text-3xl font-bold tracking-tight text-slate-900">
-            Eğitim Projelerim &amp; Çalışmalarım
+        <div className="text-center max-w-2xl mx-auto mb-11">
+          <span className="inline-block rounded-full bg-violet-100 text-violet-800 px-4 py-1.5 text-sm font-bold mb-3">
+            Ders Dışındaki Çalışmalar
+          </span>
+          <h2 className="font-display text-3xl sm:text-5xl font-semibold text-slate-900">
+            Eğitim Projelerim &amp; Gönüllülük
           </h2>
-          <p className="mt-2 text-sm sm:text-base text-slate-600">
-            Özel derslerin yanında içerik üretimi, soru yazarlığı ve eğitim girişimleriyle
-            öğrencilere destek oluyorum.
-          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           {projects.map((project) => (
             <div
               key={project.title}
-              className="rounded-2xl border border-slate-200/90 bg-white p-6 flex flex-col justify-between hover:border-slate-300 transition-colors"
+              className="rounded-[26px] border-2 border-slate-100 bg-slate-50/50 p-6 sm:p-7 flex flex-col justify-between hover:border-primary-200 hover:bg-white transition-all"
             >
               <div>
                 <div className="flex items-start gap-4">
-                  <div className="h-12 w-12 rounded-xl border border-slate-100 bg-slate-50 flex-shrink-0 flex items-center justify-center overflow-hidden p-1.5">
+                  <div className="h-14 w-14 rounded-2xl border border-slate-200 bg-white flex-shrink-0 flex items-center justify-center overflow-hidden p-2 shadow-sm">
                     {project.image ? (
                       <Image
                         src={project.image}
                         alt={project.title}
-                        width={40}
-                        height={40}
+                        width={42}
+                        height={42}
                         className="object-contain"
                       />
                     ) : (
-                      <span className="text-base font-bold text-primary-600">AT</span>
+                      <span className="font-display text-lg font-semibold text-primary-600">
+                        AT
+                      </span>
                     )}
                   </div>
-                  <div className="min-w-0">
-                    <h3 className="text-base sm:text-lg font-bold text-slate-900">
+                  <div>
+                    <h3 className="font-display text-xl sm:text-2xl font-semibold text-slate-900">
                       {project.title}
                     </h3>
                     <div className="mt-1.5 flex flex-wrap gap-1.5">
                       {project.tags.map((tag) => (
                         <span
                           key={tag}
-                          className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600"
+                          className="rounded-full bg-white border border-slate-200 px-3 py-0.5 text-xs font-bold text-slate-600"
                         >
                           {tag}
                         </span>
@@ -99,26 +114,49 @@ export default function Projects() {
                   </div>
                 </div>
 
-                <p className="mt-4 text-sm text-slate-600 leading-relaxed">
+                <p className="mt-4 text-base font-medium text-slate-600 leading-relaxed">
                   {project.description}
                 </p>
               </div>
 
-              {project.links.length > 0 && (
-                <div className="mt-4 pt-4 border-t border-slate-100 flex flex-wrap gap-3">
-                  {project.links.map((link) => (
-                    <a
-                      key={link.label}
-                      href={link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-xs sm:text-sm font-semibold text-primary-600 hover:text-primary-700"
-                    >
-                      {link.label}
-                    </a>
-                  ))}
+              {project.link && (
+                <div className="mt-5 pt-4 border-t border-slate-200/70">
+                  <a
+                    href={project.link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center text-sm sm:text-base font-extrabold text-primary-600 hover:text-primary-700"
+                  >
+                    {project.link.label}
+                  </a>
                 </div>
               )}
+            </div>
+          ))}
+        </div>
+
+        {/* Volunteer cards */}
+        <div className="mt-6 grid md:grid-cols-2 gap-5">
+          {volunteerWorks.map((work) => (
+            <div
+              key={work.title}
+              className="rounded-[26px] border-2 border-amber-100 bg-amber-50/40 p-6 flex items-start gap-4"
+            >
+              <div className="relative h-14 w-14 flex-shrink-0 rounded-2xl border border-amber-100 bg-white p-1.5">
+                <Image
+                  src={assetPath(work.logo)}
+                  alt={work.title}
+                  fill
+                  className="object-contain p-1"
+                />
+              </div>
+              <div>
+                <h3 className="font-display text-xl font-semibold text-slate-900">{work.title}</h3>
+                <p className="text-xs sm:text-sm font-bold text-slate-500 mt-0.5">{work.period}</p>
+                <p className="mt-2 text-sm sm:text-base font-medium text-slate-600 leading-relaxed">
+                  {work.description}
+                </p>
+              </div>
             </div>
           ))}
         </div>

@@ -5,7 +5,6 @@ import ExamResults from '@/components/ExamResults'
 import About from '@/components/About'
 import FaqSection from '@/components/FaqSection'
 import Projects from '@/components/Projects'
-import VolunteerWork from '@/components/VolunteerWork'
 import Achievements from '@/components/Achievements'
 
 export default function Home() {
@@ -19,30 +18,29 @@ export default function Home() {
         <About />
         <FaqSection />
         <Projects />
-        <VolunteerWork />
         <Achievements />
       </main>
-      <footer className="w-full border-t border-slate-200 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-slate-500">
+      <footer className="w-full border-t border-slate-100 bg-white">
+        <div className="max-w-6xl mx-auto px-5 sm:px-8 py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm font-semibold text-slate-500">
           <span>
             © {new Date().getFullYear()}{' '}
-            <strong className="font-semibold text-slate-800">Arda Taşkın</strong>. Tüm hakları
+            <strong className="font-extrabold text-slate-800">Arda Taşkın</strong>. Tüm hakları
             saklıdır.
           </span>
-          <div className="flex flex-wrap items-center justify-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-5">
             <a
               href="https://odtubilgisayarkocluk.org/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-slate-900 font-medium transition-colors"
+              className="hover:text-primary-600 transition-colors"
             >
-              Koçluk (odtubilgisayarkocluk.org)
+              odtubilgisayarkocluk.org
             </a>
             <a
               href="https://odtubilgisayarkocluk.org/yks-kocluk.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-slate-900 transition-colors"
+              className="hover:text-primary-600 transition-colors"
             >
               YKS Koçluğu
             </a>
@@ -50,7 +48,7 @@ export default function Home() {
               href="https://odtubilgisayarkocluk.org/lgs-kocluk.html"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-slate-900 transition-colors"
+              className="hover:text-primary-600 transition-colors"
             >
               LGS Koçluğu
             </a>

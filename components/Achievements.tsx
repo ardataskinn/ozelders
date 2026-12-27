@@ -6,33 +6,33 @@ export default function Achievements() {
   )
 
   return (
-    <section id="contact" className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-white scroll-mt-16">
-      <div className="max-w-4xl mx-auto">
-        <div className="rounded-3xl bg-slate-900 px-6 py-12 sm:px-12 sm:py-14 text-center text-white shadow-[0_18px_48px_rgba(15,23,42,0.14)]">
-          <p className="text-xs font-semibold uppercase tracking-widest text-amber-300 mb-3">
-            Hemen Başlayalım
-          </p>
-          <h2 className="text-2xl sm:text-4xl font-bold tracking-tight">
+    <section id="contact" className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-16">
+      <div className="max-w-5xl mx-auto">
+        <div className="rounded-[34px] bg-gradient-to-br from-primary-600 via-primary-600 to-blue-700 px-7 py-12 sm:px-14 sm:py-16 text-center text-white shadow-[0_20px_50px_rgba(37,99,235,0.22)]">
+          <span className="inline-block rounded-full bg-white/15 px-4 py-1.5 text-sm font-bold text-blue-50 mb-4">
+            Hemen Konuşalım
+          </span>
+          <h2 className="font-display text-3xl sm:text-5xl font-semibold leading-tight">
             Aklındaki Soruları Sor veya İlk Dersi Planla
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-slate-300 max-w-xl mx-auto leading-relaxed">
+          <p className="mt-4 text-base sm:text-xl font-medium text-blue-100 max-w-2xl mx-auto leading-relaxed">
             Sınıf seviyesi, uygun günler ve indirimli tanışma dersi için WhatsApp&apos;tan kısa bir
             mesaj bırakman yeterli; aynı gün içinde dönüş yapıyorum.
           </p>
 
-          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5">
             <a
               href={waHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-500 px-6 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-950 hover:bg-emerald-400 transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-amber-300 px-8 py-4 text-base sm:text-lg font-extrabold text-slate-900 hover:bg-amber-200 hover:-translate-y-0.5 transition-all shadow-sm"
             >
               <span>WhatsApp ile Mesaj Gönder</span>
               <span aria-hidden="true">→</span>
             </a>
             <a
               href="#pricing"
-              className="w-full sm:w-auto inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-800/70 px-6 py-3.5 text-sm sm:text-[15px] font-semibold text-slate-200 hover:bg-slate-800 transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center rounded-full border-2 border-white/30 bg-white/10 px-8 py-4 text-base sm:text-lg font-bold text-white hover:bg-white/20 transition-colors"
             >
               Paketlere Geri Dön
             </a>
