@@ -62,17 +62,13 @@ export default function ExamResults() {
               </span>
             </div>
 
-            <div className="my-6">
+            <div className="mt-6">
               <div className="font-display text-5xl sm:text-6xl font-semibold leading-none">
                 Türkiye 536.
               </div>
               <p className="mt-3 text-base sm:text-lg font-medium text-teal-50 leading-relaxed">
                 ODTÜ Bilgisayar Mühendisliği bölümüne yerleştiğim sıralama.
               </p>
-            </div>
-
-            <div className="text-xs sm:text-sm font-bold text-teal-100/90">
-              Sınav stratejisi + güçlü matematik &amp; fen temeli
             </div>
           </div>
 
