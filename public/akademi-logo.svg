@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#FFFFFF" />
+  <g stroke="#D7E5F5" stroke-width="1">
+    <line x1="0" y1="14" x2="64" y2="14" />
+    <line x1="0" y1="26" x2="64" y2="26" />
+    <line x1="0" y1="38" x2="64" y2="38" />
+    <line x1="0" y1="50" x2="64" y2="50" />
+  </g>
+  <line x1="13" y1="0" x2="13" y2="64" stroke="#E07676" stroke-width="1.5" />
+  <text
+    x="37"
+    y="44"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-size="36"
+    fill="#141413"
+  >A</text>
+  <path
+    d="M20 51.5 Q37 48.5 52 50.8"
+    fill="none"
+    stroke="#C93834"
+    stroke-width="2.8"
+    stroke-linecap="round"
+  />
+</svg>

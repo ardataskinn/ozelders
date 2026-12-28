@@ -129,30 +129,48 @@ export const LESSON_PACKAGES: LessonPackage[] = [
   },
 ]
 
-export const FAQ_ITEMS = [
+export interface FaqItem {
+  question: string
+  answer: string
+  link?: {
+    label: string
+    href: string
+  }
+}
+
+export const FAQ_ITEMS: FaqItem[] = [
+  {
+    question: 'Yapamadığımız soruları sorabilir miyiz?',
+    answer:
+      'Evet, kesinlikle. Dershanede sıra beklemek ya da teneffüste hoca aramak çok vakit kaybettiriyor. Yapamadığın soruları dersten önce bana fotoğraf olarak atabilirsin; derste hiç vakit kaybetmeden doğrudan onların üzerinden geçip mantığını oturturuz. Düzenli paketlerde ders dışında da kısa sorularını WhatsApp\'tan gönderebilirsin.',
+  },
+  {
+    question: 'Okul yazılılarından önce çalıştırıyor musun?',
+    answer:
+      'Evet! İlla uzun dönemli ders almak zorunda değilsin. Yazılı haftası öncesinde tek seferlik ders ayarlayıp örnek yazılılar çözebilir, çıkabilecek soru tiplerinin üzerinden geçerek sınava eksiksiz girebiliriz.',
+  },
   {
     question: 'Hangi sınıflara ve derslere özel ders veriyorsun?',
     answer:
-      'Ortaokul (5–7. sınıf) ve LGS (8. sınıf) Matematik ile Fen Bilimleri. YKS ve LGS için ayrıca birebir sınav koçluğu veriyorum.',
+      'Ortaokul (5, 6, 7. sınıf) ve LGS (8. sınıf) öğrencileriyle ağırlıklı olarak Matematik ve Fen Bilimleri çalışıyorum. Konu anlatımı, soru çözümü veya deneme analizi — neye ihtiyacın varsa ona göre ilerliyoruz.',
   },
   {
-    question: 'Online dersler nasıl işliyor?',
+    question: 'Özel dersin yanında koçluk veya çalışma programı da yapıyor musun?',
     answer:
-      'Grafik tablet ve canlı tahta üzerinden işliyoruz. Çözdüğümüz tüm soru ve notlar ders sonunda PDF olarak paylaşılıyor.',
+      'Düzenli ders paketlerinde ödev ve deneme takibini zaten yapıyoruz. Ama konu anlatımından çok haftalık program, günlük kontrol, deneme analizi ve moral/mental destek arıyorsan bunun için ayrı bir birebir koçluk sistemim var.',
+    link: {
+      label: 'Koçluk sayfama göz at (odtubilgisayarkocluk.org) ↗',
+      href: 'https://odtubilgisayarkocluk.org/',
+    },
   },
   {
-    question: 'Ankara yüz yüze derslerde ulaşım nasıl oluyor?',
+    question: 'Online dersler nasıl işliyor, Ankara yüz yüze nasıl oluyor?',
     answer:
-      'Okul döneminde Ankara Çankaya\'dayım ve Ankara içi ulaşımı kendim sağlıyorum. Semt ve saat uygunluğunu mesajla netleştirebiliriz.',
+      'Online dersleri grafik tablet ve canlı tahta üzerinden yapıyoruz; çözdüğümüz tüm soru ve notlar ders sonunda PDF olarak elinde kalıyor. Okul döneminde Ankara Çankaya\'dayım ve Ankara içi yüz yüze derslerde ulaşımı kendim sağlıyorum.',
   },
   {
-    question: 'İlk dersten sonra devam etmek zorunlu mu?',
+    question: 'İlk dersten sonra devam zorunlu mu? İptal ve ödeme nasıl?',
     answer:
-      'Hayır. İlk ders tamamen tanışma ve seviye tespiti amaçlıdır; içinize sinerse devam ederiz.',
-  },
-  {
-    question: 'İptal, erteleme ve ödeme nasıl yapılıyor?',
-    answer:
-      '12 saat önceden haber verildiğinde dersi ücretsiz erteleyebiliyoruz. Ödeme havale/EFT ile (tek derste ders sonrası, paketlerde başlangıçta) yapılır.',
+      'İlk dersten sonra devam etme zorunluluğu yok; amacımız birbirimizi tanıyıp seviyeyi görmek. Ders saatinden en az 12 saat önce haber verildiğinde dersi ücretsiz erteleyebiliyoruz. Ödemeler tek derste ders sonrası, paketlerde başlangıçta havale/EFT ile yapılıyor.',
   },
 ]

@@ -54,7 +54,17 @@ export default function FaqSection() {
                 </button>
                 {isOpen && (
                   <div className="px-6 pb-5 text-base sm:text-lg font-medium text-slate-600 leading-relaxed border-t border-slate-100 pt-3.5">
-                    {item.answer}
+                    <p>{item.answer}</p>
+                    {item.link && (
+                      <a
+                        href={item.link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-3 inline-flex items-center text-sm sm:text-base font-extrabold text-orange-600 hover:text-orange-700"
+                      >
+                        {item.link.label}
+                      </a>
+                    )}
                   </div>
                 )}
               </div>
