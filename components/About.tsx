@@ -1,12 +1,6 @@
 import Image from 'next/image'
 import { assetPath } from '@/lib/basePath'
 
-const TRAITS = [
-  { label: 'Sabırlı & pozitif iletişim', style: 'bg-amber-100/90 text-amber-900' },
-  { label: 'Ezbersiz anlatım', style: 'bg-teal-100/90 text-teal-900' },
-  { label: 'Rahat soru sorma ortamı', style: 'bg-orange-100/90 text-orange-900' },
-]
-
 export default function About() {
   return (
     <section
@@ -31,17 +25,6 @@ export default function About() {
                 Sabırlı, enerjik ve sıcak bir ders ortamı kurarım; öğrenci çekinmeden her sorusunu
                 sorar. Bir yöntem oturmazsa sıkılmadan farklı bir yolla anlatır, konuyu netleştiririm.
               </p>
-            </div>
-
-            <div className="mt-6 flex flex-wrap gap-2.5">
-              {TRAITS.map((t) => (
-                <span
-                  key={t.label}
-                  className={`rounded-full px-4 py-1.5 text-sm font-extrabold ${t.style}`}
-                >
-                  ✓ {t.label}
-                </span>
-              ))}
             </div>
           </div>
 

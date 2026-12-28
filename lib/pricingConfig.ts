@@ -14,7 +14,6 @@ export const FIRST_LESSON_CAMPAIGN = {
   subtitle:
     'Önce bir ders yapıp seviyeyi ve ders işleyişimizi görelim. Devam etme zorunluluğu yok.',
   duration: '50 dk',
-  highlights: ['Seviye tespiti', 'Çalışma önerisi', 'Veli geri bildirimi'],
   pricing: {
     online: {
       price: '500 ₺',

@@ -102,21 +102,9 @@ export default function PricingSection() {
               <h3 className="font-display text-2xl sm:text-3xl font-semibold text-slate-900">
                 {FIRST_LESSON_CAMPAIGN.title}
               </h3>
-              <p className="mt-1.5 text-base sm:text-lg font-medium text-slate-600">
+              <p className="mt-2 text-base sm:text-lg font-medium text-slate-600 leading-relaxed">
                 {FIRST_LESSON_CAMPAIGN.subtitle}
               </p>
-
-              <div className="mt-4 flex flex-wrap gap-2">
-                {FIRST_LESSON_CAMPAIGN.highlights.map((item) => (
-                  <span
-                    key={item}
-                    className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF9F2] border border-orange-200/70 px-3.5 py-1 text-xs sm:text-sm font-bold text-slate-700"
-                  >
-                    <span className="text-teal-600 font-extrabold">✓</span>
-                    {item}
-                  </span>
-                ))}
-              </div>
             </div>
 
             {/* Right price & direct CTA */}
