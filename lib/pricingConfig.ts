@@ -171,6 +171,6 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'İlk dersten sonra devam zorunlu mu? İptal ve ödeme nasıl?',
     answer:
-      'İlk dersten sonra devam etme zorunluluğu yok; amacımız birbirimizi tanıyıp seviyeyi görmek. Ders saatinden en az 12 saat önce haber verildiğinde dersi ücretsiz erteleyebiliyoruz. Ödemeler tek derste ders sonrası, paketlerde başlangıçta havale/EFT ile yapılıyor.',
+      'İlk dersten sonra devam etme zorunluluğu yok; amacımız birbirimizi tanıyıp seviyeyi görmek. Ders saatini değiştirmen gerekirse uygun bir vakit önceden haber verirsen saati birlikte güncelleyebiliriz. Ödemeler tek derste ders sonrası, paketlerde ise başlangıçta havale/EFT ile yapılıyor.',
   },
 ]
