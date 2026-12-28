@@ -6,38 +6,26 @@ export default function Projects() {
     {
       title: 'Soru Yazarlığı',
       description:
-        'Büyük yayınevlerinde basılan özgün sorular ve birçok okulda kullanılan ücretsiz yazılılar hazırladım.',
-      tag: 'Yayınevleri & Yazılılar',
+        'Liseden beri soru yazıyorum. Bazı sorularım büyük yayınevlerinde basıldı; hazırladığım ücretsiz yazılılar da birçok okulda kullanıldı.',
       accent: 'border-teal-100 hover:border-teal-300',
       image: assetPath('/paper.png'),
-      link: { label: 'Örnek sorular →', href: 'https://darajaokullari.blogspot.com/?m=1' },
+      link: { label: 'Örnek sorulara bak →', href: 'https://darajaokullari.blogspot.com/?m=1' },
     },
     {
       title: 'Daraja Okulları',
       description:
-        'Deprem sonrası dönemde ücretsiz YouTube dersleri ve pratik odaklı materyallerle öğrencilere destek oldum.',
-      tag: 'Ücretsiz YouTube Dersleri',
+        'Deprem sonrası dönemde ücretsiz YouTube dersleri ve pratik odaklı materyaller hazırlayıp birçok öğrenciye ulaştığım eğitim projem.',
       accent: 'border-emerald-100 hover:border-emerald-300',
       image: assetPath('/IMG_2755.png'),
       link: null,
     },
     {
-      title: 'Tavsiye Videoları (50.000+)',
+      title: 'Tavsiye Videoları',
       description:
-        'YKS, LGS ve MSÜ strateji videolarım 50.000 üzerinde izlenmeye ulaştı ve hâlâ geri dönüş alıyor.',
-      tag: 'Video Serisi',
+        'YKS, LGS ve MSÜ deneyimlerimi paylaştığım videolar 50.000\'den fazla izlendi; öğrencilerden hâlâ çok güzel dönüşler alıyorum.',
       accent: 'border-orange-100 hover:border-orange-300',
       image: assetPath('/Youtube_logo.png'),
       link: null,
-    },
-    {
-      title: 'Bire bir Sınav Koçluğu',
-      description:
-        'Sadece program yazmak değil; doğru iletişim ve sürdürülebilir çalışma alışkanlığı kazandırma odaklı mentorluk.',
-      tag: 'YKS & LGS',
-      accent: 'border-amber-100 hover:border-amber-300',
-      image: assetPath('/mentoring.png'),
-      link: { label: 'Koçluk sayfası ↗', href: 'https://odtubilgisayarkocluk.org/' },
     },
   ]
 
@@ -45,7 +33,7 @@ export default function Projects() {
     <section id="projects" className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-20">
       <div className="max-w-6xl mx-auto">
         <div className="text-center max-w-xl mx-auto mb-10">
-          <span className="inline-block rounded-full bg-white border border-teal-200/80 text-teal-800 px-4 py-1 text-sm font-extrabold mb-2.5">
+          <span className="inline-block rounded-full bg-teal-50 border border-teal-200/80 text-teal-800 px-4 py-1 text-sm font-extrabold mb-2.5">
             Eğitim Çalışmaları
           </span>
           <h2 className="font-display text-3xl sm:text-5xl font-semibold text-slate-900">
@@ -53,70 +41,98 @@ export default function Projects() {
           </h2>
         </div>
 
-        {/* Balanced 2x2 Projects Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        {/* Flagship Showstopper: Arda Taşkın Akademi */}
+        <div className="relative overflow-hidden mb-6 rounded-[32px] bg-gradient-to-br from-slate-900 via-[#0E2F2D] to-teal-900 p-7 sm:p-10 text-white shadow-[0_22px_54px_rgba(15,23,42,0.22)] border-2 border-teal-700/60">
+          {/* Ambient golden & teal glow orbs */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -top-20 -right-12 h-64 w-64 rounded-full bg-amber-300/25 blur-3xl"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -bottom-24 left-12 h-64 w-64 rounded-full bg-teal-400/20 blur-3xl"
+          />
+
+          <div className="relative flex flex-col lg:flex-row lg:items-center justify-between gap-7">
+            <div className="flex flex-col sm:flex-row items-start gap-5 max-w-2xl">
+              <div className="h-16 w-16 flex-shrink-0 rounded-2xl bg-gradient-to-br from-amber-300 to-orange-400 text-slate-950 flex items-center justify-center font-display text-2xl font-bold shadow-[0_10px_28px_rgba(251,191,36,0.32)]">
+                AT
+              </div>
+              <div>
+                <div className="flex flex-wrap items-center gap-2 mb-2">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-300 text-slate-950 px-3.5 py-0.5 text-xs font-extrabold tracking-wide">
+                    <span>✦</span> YENİ PROJE · YAKINDA
+                  </span>
+                  <span className="text-xs sm:text-sm font-bold text-teal-200/90">
+                    ardataskinakademi.com
+                  </span>
+                </div>
+
+                <h3 className="font-display text-2xl sm:text-4xl font-semibold text-white leading-tight">
+                  Arda Taşkın Akademi
+                </h3>
+                <p className="mt-2.5 text-base sm:text-lg font-medium text-teal-50/90 leading-relaxed">
+                  LGS ve YKS hazırlığını daha düzenli ve interaktif hale getirmek için sıfırdan
+                  kurduğum öğrenme platformum. Açılıştan ilk haberdar olmak için ön kayıt
+                  bırakabilirsin.
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-col items-stretch sm:items-start lg:items-end gap-2 flex-shrink-0">
+              <a
+                href="https://ardataskinakademi.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-amber-300 px-8 py-4 text-base sm:text-lg font-extrabold text-slate-950 shadow-[0_5px_0_#d97706] hover:bg-amber-200 active:translate-y-0.5 active:shadow-none transition-all"
+              >
+                <span>Ön Kayıt Ol</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <span className="text-center lg:text-right text-xs font-bold text-teal-200/80">
+                LGS &amp; YKS İnteraktif Platform
+              </span>
+            </div>
+          </div>
+        </div>
+
+        {/* Clean 3-Column Other Projects Grid (zero grey tags, natural copy) */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           {projects.map((project) => (
             <div
               key={project.title}
-              className={`rounded-[26px] border-2 bg-white p-6 flex items-start gap-4 shadow-[0_6px_20px_rgba(15,23,42,0.03)] hover:-translate-y-0.5 transition-all ${project.accent}`}
+              className={`rounded-[26px] border-2 bg-white p-6 flex flex-col justify-between shadow-[0_6px_20px_rgba(15,23,42,0.03)] hover:-translate-y-0.5 transition-all ${project.accent}`}
             >
-              <div className="h-14 w-14 rounded-2xl border-2 border-slate-100 bg-slate-50/70 flex-shrink-0 flex items-center justify-center overflow-hidden p-2">
-                <Image
-                  src={project.image}
-                  alt={project.title}
-                  width={38}
-                  height={38}
-                  className="object-contain"
-                />
-              </div>
-              <div className="min-w-0 flex-1">
-                <div className="flex flex-wrap items-center gap-2">
-                  <h3 className="font-display text-xl font-semibold text-slate-900">
-                    {project.title}
-                  </h3>
-                  <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-bold text-slate-600">
-                    {project.tag}
-                  </span>
+              <div>
+                <div className="h-14 w-14 rounded-2xl border-2 border-slate-100 bg-slate-50/70 flex items-center justify-center overflow-hidden p-2 mb-4">
+                  <Image
+                    src={project.image}
+                    alt={project.title}
+                    width={38}
+                    height={38}
+                    className="object-contain"
+                  />
                 </div>
-                <p className="mt-2 text-sm sm:text-base font-medium text-slate-600 leading-relaxed">
+                <h3 className="font-display text-xl sm:text-2xl font-semibold text-slate-900">
+                  {project.title}
+                </h3>
+                <p className="mt-2.5 text-sm sm:text-base font-medium text-slate-600 leading-relaxed">
                   {project.description}
                 </p>
-                {project.link && (
-                  <a
-                    href={project.link.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-2.5 inline-flex items-center text-sm font-extrabold text-teal-700 hover:text-teal-800"
-                  >
-                    {project.link.label}
-                  </a>
-                )}
               </div>
+
+              {project.link && (
+                <a
+                  href={project.link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 inline-flex items-center text-sm sm:text-base font-extrabold text-teal-700 hover:text-teal-800"
+                >
+                  {project.link.label}
+                </a>
+              )}
             </div>
           ))}
-        </div>
-
-        {/* Upcoming Academy Highlight Row */}
-        <div className="mt-5 rounded-[26px] border-2 border-teal-200/80 bg-white p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="flex items-center gap-4">
-            <div className="h-14 w-14 flex-shrink-0 rounded-2xl bg-teal-600 text-white flex items-center justify-center font-display text-xl font-semibold shadow-sm">
-              AT
-            </div>
-            <div>
-              <div className="flex flex-wrap items-center gap-2">
-                <h3 className="font-display text-xl font-semibold text-slate-900">
-                  Arda Taşkın Akademi
-                </h3>
-                <span className="rounded-full bg-amber-300 text-slate-900 px-3 py-0.5 text-xs font-extrabold">
-                  Yakında
-                </span>
-              </div>
-              <p className="mt-1 text-sm sm:text-base font-medium text-slate-600">
-                Konu anlatımları, özgün sorular ve çalışma takibini bir arada sunacak dijital eğitim
-                platformum.
-              </p>
-            </div>
-          </div>
         </div>
       </div>
     </section>
