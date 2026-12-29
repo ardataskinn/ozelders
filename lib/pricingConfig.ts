@@ -40,31 +40,29 @@ export const STANDARD_LESSON = {
     online: {
       price: '1.000 ₺',
       isContactOnly: false,
-      unitNote: '50 dk · Canlı tahta + PDF ders notu',
+      unitNote: '50 dk · Online birebir',
     },
     inPerson: {
       price: 'İletişime geçin*',
       isContactOnly: true,
-      unitNote: '* Ankara yüz yüze ücret bilgisi için iletişime geçebilirsiniz.',
+      unitNote: '50 dk · Konuma göre belirlenir',
     },
   },
   features: {
     online: [
       'Konu anlatımı, soru çözümü ve yazılı hazırlığı',
       'Çözülen tüm notlar ders sonunda PDF olarak paylaşılır',
-      'Paket veya peşin zorunluluğu yok, ödeme ders sonrası',
     ],
     inPerson: [
       'Konu anlatımı, soru çözümü ve yazılı hazırlığı',
       'Ankara içi yüz yüze birebir ders',
-      'Paket veya peşin zorunluluğu yok, ödeme ders sonrası',
     ],
   },
   ctaText: 'Ders İçin Yaz',
 }
 
 export const ANKARA_PRICE_FOOTNOTE =
-  '* Ankara içi yüz yüze ders ücretleri konum ve programa göre değişmektedir; bilgi almak için WhatsApp’tan iletişime geçebilirsiniz.'
+  '* Ankara içi yüz yüze ders ücretleri konum ve programa göre değişmektedir; bilgi için WhatsApp’tan iletişime geçebilirsiniz.'
 
 export interface FaqItem {
   question: string
