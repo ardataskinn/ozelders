@@ -2,7 +2,6 @@
 
 import { useState } from 'react'
 import {
-  ANKARA_PRICE_FOOTNOTE,
   FIRST_LESSON_CAMPAIGN,
   STANDARD_LESSON,
   buildWhatsAppUrl,
@@ -195,11 +194,6 @@ export default function PricingSection() {
             </div>
           )}
         </div>
-
-        {/* Asterisk footnote for Ankara in-person pricing */}
-        <p className="mt-4 text-center sm:text-left text-xs sm:text-sm font-bold text-slate-500">
-          {ANKARA_PRICE_FOOTNOTE}
-        </p>
 
         {/* Clean, Warm Sınav Koçluğu Card */}
         <div className="mt-8 rounded-[30px] border-2 border-orange-200/90 bg-gradient-to-br from-[#FFF9F2] via-white to-[#FFF3E3] p-7 sm:p-9 shadow-[0_14px_38px_rgba(249,115,22,0.08)] flex flex-col lg:flex-row lg:items-center justify-between gap-7">
