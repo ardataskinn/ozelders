@@ -2,7 +2,7 @@ import { buildWhatsAppUrl } from '@/lib/pricingConfig'
 
 export default function Achievements() {
   const waHref = buildWhatsAppUrl(
-    'Merhaba Arda Hocam, özel ders ve ilk tanışma dersi hakkında bilgi almak istiyorum.'
+    'Merhaba Arda Hocam, birebir özel ders hakkında bilgi almak istiyorum.'
   )
 
   return (
@@ -23,7 +23,7 @@ export default function Achievements() {
               Ulaş Bana
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-semibold leading-tight">
-              İlk Tanışma Dersi İçin Hemen Yaz
+              Ders İçin Hemen Yaz
             </h2>
             <p className="mt-3 text-base sm:text-xl font-medium text-teal-50 max-w-xl mx-auto">
               Sınıf seviyesi ve uygun günler için kısa bir mesaj bırakman yeterli; aynı gün dönüyorum.
@@ -43,7 +43,7 @@ export default function Achievements() {
                 href="#pricing"
                 className="w-full sm:w-auto inline-flex items-center justify-center rounded-full border-2 border-white/30 bg-white/10 px-8 py-4 text-base sm:text-lg font-extrabold text-white hover:bg-white/20 transition-colors"
               >
-                Ücretleri Gör
+                Ücreti Gör
               </a>
             </div>
           </div>

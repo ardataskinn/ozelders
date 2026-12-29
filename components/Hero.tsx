@@ -8,8 +8,8 @@ const SUBJECT_CHIPS = [
 ]
 
 export default function Hero() {
-  const trialUrl = buildWhatsAppUrl(
-    'Merhaba Arda Hocam, 500 TL ilk tanışma ve seviye tespit dersi hakkında bilgi almak istiyorum.'
+  const waUrl = buildWhatsAppUrl(
+    'Merhaba Arda Hocam, birebir özel ders hakkında bilgi almak istiyorum.'
   )
 
   return (
@@ -93,16 +93,16 @@ export default function Hero() {
             href="#pricing"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-teal-600 px-8 py-4 text-base sm:text-lg font-extrabold text-white shadow-[0_5px_0_#115e59] hover:bg-teal-500 active:translate-y-1 active:shadow-none transition-all"
           >
-            <span>Fiyatları Gör</span>
+            <span>Ücreti Gör</span>
             <span aria-hidden="true">↓</span>
           </a>
           <a
-            href={trialUrl}
+            href={waUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border-2 border-orange-200 bg-orange-50/90 px-8 py-4 text-base sm:text-lg font-extrabold text-orange-900 shadow-[0_4px_0_#fed7aa] hover:bg-orange-100/80 active:translate-y-0.5 active:shadow-none transition-all"
           >
-            <span>İlk Ders · 500 ₺</span>
+            <span>WhatsApp&apos;tan Yaz</span>
             <span aria-hidden="true">→</span>
           </a>
         </div>

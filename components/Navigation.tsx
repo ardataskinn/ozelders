@@ -6,7 +6,7 @@ import { assetPath } from '@/lib/basePath'
 import { buildWhatsAppUrl } from '@/lib/pricingConfig'
 
 const NAV_ITEMS = [
-  { id: 'pricing', label: 'Fiyatlar' },
+  { id: 'pricing', label: 'Ücret' },
   { id: 'about', label: 'Hakkımda' },
   { id: 'results', label: 'Sonuçlar' },
   { id: 'projects', label: 'Projeler' },
@@ -54,7 +54,7 @@ export default function Navigation() {
   }
 
   const whatsappHref = buildWhatsAppUrl(
-    'Merhaba Arda Hocam, özel ders ve ilk ders kampanyası hakkında bilgi almak istiyorum.'
+    'Merhaba Arda Hocam, birebir özel ders hakkında bilgi almak istiyorum.'
   )
 
   return (

@@ -2,7 +2,6 @@
 
 import { useState } from 'react'
 import {
-  FIRST_LESSON_CAMPAIGN,
   STANDARD_LESSON,
   buildWhatsAppUrl,
   type LessonMode,
@@ -11,12 +10,7 @@ import {
 export default function PricingSection() {
   const [mode, setMode] = useState<LessonMode>('online')
   const modeLabel = mode === 'online' ? 'Online' : 'Ankara Yüz Yüze'
-  const campaignPrice = FIRST_LESSON_CAMPAIGN.pricing[mode]
   const standardPrice = STANDARD_LESSON.pricing[mode]
-
-  const campaignWhatsAppUrl = buildWhatsAppUrl(
-    `Merhaba Arda Hocam, ${modeLabel} "${FIRST_LESSON_CAMPAIGN.title}" (${campaignPrice.price}) için uygun günleri konuşabilir miyiz?`
-  )
 
   const standardWhatsAppUrl = buildWhatsAppUrl(
     `Merhaba Arda Hocam, ${modeLabel} birebir özel ders (${standardPrice.price} / 50 dk) hakkında bilgi almak istiyorum.`
@@ -42,7 +36,7 @@ export default function PricingSection() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
             <h2 className="font-display text-3xl sm:text-5xl font-semibold text-slate-900">
-              Ders Ücretleri
+              Ders Ücreti
             </h2>
           </div>
 
@@ -90,71 +84,11 @@ export default function PricingSection() {
           </div>
         </div>
 
-        {/* Two Simple, Direct Cards: First Lesson (500 TL) + Standard Lesson (1.000 TL) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Card 1: First Lesson */}
-          <div className="relative flex flex-col justify-between rounded-[30px] border-2 border-orange-200/90 bg-gradient-to-br from-[#FFF9F2] via-white to-[#FFFDF7] p-7 sm:p-8 shadow-[0_12px_34px_rgba(249,115,22,0.08)] transition-all duration-200 hover:-translate-y-1">
-            <div>
-              <div className="flex flex-wrap items-center gap-2.5 mb-3">
-                <span className="rounded-full bg-amber-200/90 text-slate-900 px-3.5 py-1 text-xs sm:text-sm font-extrabold">
-                  {FIRST_LESSON_CAMPAIGN.badge}
-                </span>
-                <span className="text-sm font-bold text-slate-500">
-                  {modeLabel} · {FIRST_LESSON_CAMPAIGN.duration}
-                </span>
-              </div>
-
-              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-slate-900 leading-tight">
-                {FIRST_LESSON_CAMPAIGN.title}
-              </h3>
-              <p className="mt-2.5 text-base font-medium text-slate-600 leading-relaxed">
-                {FIRST_LESSON_CAMPAIGN.subtitle}
-              </p>
-
-              {/* Price with hand-drawn amber loop */}
-              <div className="mt-6 pt-5 border-t-2 border-orange-100 flex items-center gap-3.5">
-                <span className="text-xl font-bold text-slate-400 line-through">
-                  {campaignPrice.originalPrice}
-                </span>
-                <div className="relative inline-flex items-center justify-center px-4 py-1.5">
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 150 68"
-                    fill="none"
-                    className="pointer-events-none absolute inset-0 h-full w-full text-amber-400"
-                    preserveAspectRatio="none"
-                  >
-                    <path
-                      d="M16 14C46 2 118 3 137 19C152 32 140 54 108 61C72 68 18 63 8 44C1 30 14 14 36 10"
-                      stroke="currentColor"
-                      strokeWidth="2.8"
-                      strokeLinecap="round"
-                    />
-                  </svg>
-                  <span className="relative font-display text-4xl sm:text-5xl font-semibold text-slate-900">
-                    {campaignPrice.price}
-                  </span>
-                </div>
-              </div>
-              <p className="mt-2 text-sm font-bold text-slate-500">
-                İlk derse özel · {modeLabel}
-              </p>
-            </div>
-
-            <a
-              href={campaignWhatsAppUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-6 py-3.5 text-base font-extrabold text-white shadow-[0_4px_0_#c2410c] hover:bg-orange-400 active:translate-y-0.5 active:shadow-none transition-all"
-            >
-              <span>İlk Ders İçin Yaz</span>
-              <span aria-hidden="true">→</span>
-            </a>
-          </div>
-
-          {/* Card 2: Standard Per-Lesson Rate */}
-          <div className="relative flex flex-col justify-between rounded-[30px] border-2 border-teal-500 bg-gradient-to-br from-teal-600 via-teal-600 to-emerald-700 p-7 sm:p-8 text-white shadow-[0_22px_50px_rgba(13,148,136,0.24)] transition-all duration-200 hover:-translate-y-1">
-            <div>
+        {/* Single Clean, Confident Per-Lesson Card */}
+        <div className="relative overflow-hidden rounded-[32px] border-2 border-teal-500 bg-gradient-to-br from-teal-600 via-teal-600 to-emerald-700 text-white shadow-[0_22px_54px_rgba(13,148,136,0.24)]">
+          <div className="grid lg:grid-cols-12">
+            {/* Left Details */}
+            <div className="lg:col-span-7 p-7 sm:p-10">
               <div className="flex flex-wrap items-center gap-2.5 mb-3">
                 <span className="rounded-full bg-white/15 text-teal-50 px-3.5 py-1 text-xs sm:text-sm font-extrabold">
                   {STANDARD_LESSON.badge}
@@ -164,29 +98,16 @@ export default function PricingSection() {
                 </span>
               </div>
 
-              <h3 className="font-display text-2xl sm:text-3xl font-semibold leading-tight">
+              <h3 className="font-display text-2xl sm:text-4xl font-semibold leading-tight">
                 {STANDARD_LESSON.title}
               </h3>
-              <p className="mt-2.5 text-base font-medium text-teal-100 leading-relaxed">
+              <p className="mt-2.5 text-base sm:text-lg font-medium text-teal-50/95 leading-relaxed max-w-xl">
                 {STANDARD_LESSON.subtitle}
               </p>
 
-              {/* Price */}
-              <div className="mt-6 pt-5 border-t-2 border-white/15">
-                <div className="flex items-baseline gap-2">
-                  <span className="font-display text-4xl sm:text-5xl font-semibold">
-                    {standardPrice.price}
-                  </span>
-                  <span className="text-base font-bold text-teal-100">/ ders</span>
-                </div>
-                <p className="mt-1.5 text-sm font-bold text-teal-100/90">
-                  {standardPrice.unitNote}
-                </p>
-              </div>
-
-              <ul className="mt-5 space-y-2.5">
+              <ul className="mt-6 space-y-2.5">
                 {STANDARD_LESSON.features.map((feat) => (
-                  <li key={feat} className="flex items-start gap-2.5 text-[15px] font-semibold">
+                  <li key={feat} className="flex items-start gap-2.5 text-[15.5px] font-semibold">
                     <span className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-white/20 text-xs font-extrabold text-white">
                       ✓
                     </span>
@@ -196,14 +117,28 @@ export default function PricingSection() {
               </ul>
             </div>
 
-            <a
-              href={standardWhatsAppUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-7 block w-full text-center rounded-full bg-white text-teal-800 py-3.5 px-5 text-base font-extrabold shadow-[0_4px_0_rgba(15,23,42,0.16)] hover:bg-amber-50 active:translate-y-0.5 active:shadow-none transition-all"
-            >
-              {STANDARD_LESSON.ctaText} →
-            </a>
+            {/* Right Price & Direct CTA */}
+            <div className="lg:col-span-5 border-t-2 lg:border-t-0 lg:border-l-2 border-white/15 bg-black/10 p-7 sm:p-10 flex flex-col justify-center items-start lg:items-center lg:text-center">
+              <div className="flex items-baseline gap-2">
+                <span className="font-display text-5xl sm:text-6xl font-semibold">
+                  {standardPrice.price}
+                </span>
+                <span className="text-lg font-bold text-teal-100">/ ders</span>
+              </div>
+              <p className="mt-2 text-sm sm:text-base font-bold text-amber-200">
+                {standardPrice.unitNote}
+              </p>
+
+              <a
+                href={standardWhatsAppUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-full bg-white text-teal-800 py-4 px-6 text-base sm:text-lg font-extrabold shadow-[0_4px_0_rgba(15,23,42,0.18)] hover:bg-amber-50 active:translate-y-0.5 active:shadow-none transition-all"
+              >
+                <span>{STANDARD_LESSON.ctaText}</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
           </div>
         </div>
 
