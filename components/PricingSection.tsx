@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import {
   FIRST_LESSON_CAMPAIGN,
-  LESSON_PACKAGES,
+  STANDARD_LESSON,
   buildWhatsAppUrl,
   type LessonMode,
 } from '@/lib/pricingConfig'
@@ -12,9 +12,14 @@ export default function PricingSection() {
   const [mode, setMode] = useState<LessonMode>('online')
   const modeLabel = mode === 'online' ? 'Online' : 'Ankara Yüz Yüze'
   const campaignPrice = FIRST_LESSON_CAMPAIGN.pricing[mode]
+  const standardPrice = STANDARD_LESSON.pricing[mode]
 
   const campaignWhatsAppUrl = buildWhatsAppUrl(
     `Merhaba Arda Hocam, ${modeLabel} "${FIRST_LESSON_CAMPAIGN.title}" (${campaignPrice.price}) için uygun günleri konuşabilir miyiz?`
+  )
+
+  const standardWhatsAppUrl = buildWhatsAppUrl(
+    `Merhaba Arda Hocam, ${modeLabel} birebir özel ders (${standardPrice.price} / 50 dk) hakkında bilgi almak istiyorum.`
   )
 
   return (
@@ -32,12 +37,12 @@ export default function PricingSection() {
         className="pointer-events-none absolute bottom-12 -right-16 h-80 w-80 rounded-full bg-amber-100/55 blur-3xl"
       />
 
-      <div className="relative max-w-6xl mx-auto">
+      <div className="relative max-w-5xl mx-auto">
         {/* Clean Header + Mode Toggle */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
           <div>
             <h2 className="font-display text-3xl sm:text-5xl font-semibold text-slate-900">
-              Ders Paketleri
+              Ders Ücretleri
             </h2>
           </div>
 
@@ -85,13 +90,13 @@ export default function PricingSection() {
           </div>
         </div>
 
-        {/* Clean, Natural First-Lesson Card (non-ecommerce look) */}
-        <div className="relative mb-12 rounded-[30px] border-2 border-orange-200/90 bg-white/95 backdrop-blur-xl shadow-[0_12px_34px_rgba(249,115,22,0.08)]">
-          <div className="grid lg:grid-cols-12">
-            {/* Left content */}
-            <div className="lg:col-span-8 p-6 sm:p-8 lg:pr-10">
-              <div className="flex flex-wrap items-center gap-2.5 mb-2.5">
-                <span className="rounded-full bg-amber-200/90 text-slate-900 px-3.5 py-0.5 text-xs sm:text-sm font-extrabold">
+        {/* Two Simple, Direct Cards: First Lesson (500 TL) + Standard Lesson (1.000 TL) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* Card 1: First Lesson */}
+          <div className="relative flex flex-col justify-between rounded-[30px] border-2 border-orange-200/90 bg-gradient-to-br from-[#FFF9F2] via-white to-[#FFFDF7] p-7 sm:p-8 shadow-[0_12px_34px_rgba(249,115,22,0.08)] transition-all duration-200 hover:-translate-y-1">
+            <div>
+              <div className="flex flex-wrap items-center gap-2.5 mb-3">
+                <span className="rounded-full bg-amber-200/90 text-slate-900 px-3.5 py-1 text-xs sm:text-sm font-extrabold">
                   {FIRST_LESSON_CAMPAIGN.badge}
                 </span>
                 <span className="text-sm font-bold text-slate-500">
@@ -99,21 +104,19 @@ export default function PricingSection() {
                 </span>
               </div>
 
-              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-slate-900">
+              <h3 className="font-display text-2xl sm:text-3xl font-semibold text-slate-900 leading-tight">
                 {FIRST_LESSON_CAMPAIGN.title}
               </h3>
-              <p className="mt-2 text-base sm:text-lg font-medium text-slate-600 leading-relaxed">
+              <p className="mt-2.5 text-base font-medium text-slate-600 leading-relaxed">
                 {FIRST_LESSON_CAMPAIGN.subtitle}
               </p>
-            </div>
 
-            {/* Right price & direct CTA */}
-            <div className="lg:col-span-4 border-t-2 lg:border-t-0 lg:border-l-2 border-orange-100 bg-gradient-to-br from-[#FFF9F2] to-[#FFFDF7] rounded-b-[28px] lg:rounded-b-none lg:rounded-r-[28px] p-6 sm:p-8 flex flex-col justify-center items-start lg:items-center">
-              <div className="flex items-center gap-3">
-                <span className="text-lg font-bold text-slate-400 line-through">
+              {/* Price with hand-drawn amber loop */}
+              <div className="mt-6 pt-5 border-t-2 border-orange-100 flex items-center gap-3.5">
+                <span className="text-xl font-bold text-slate-400 line-through">
                   {campaignPrice.originalPrice}
                 </span>
-                <div className="relative inline-flex items-center justify-center px-3.5 py-1.5">
+                <div className="relative inline-flex items-center justify-center px-4 py-1.5">
                   <svg
                     aria-hidden="true"
                     viewBox="0 0 150 68"
@@ -128,170 +131,84 @@ export default function PricingSection() {
                       strokeLinecap="round"
                     />
                   </svg>
-                  <span className="relative font-display text-4xl font-semibold text-slate-900">
+                  <span className="relative font-display text-4xl sm:text-5xl font-semibold text-slate-900">
                     {campaignPrice.price}
                   </span>
                 </div>
               </div>
-
-              <a
-                href={campaignWhatsAppUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-5 w-full inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-6 py-3.5 text-base font-extrabold text-white shadow-[0_4px_0_#c2410c] hover:bg-orange-400 active:translate-y-0.5 active:shadow-none transition-all"
-              >
-                <span>İlk Ders İçin Yaz</span>
-                <span aria-hidden="true">→</span>
-              </a>
+              <p className="mt-2 text-sm font-bold text-slate-500">
+                İlk derse özel · {modeLabel}
+              </p>
             </div>
+
+            <a
+              href={campaignWhatsAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-7 w-full inline-flex items-center justify-center gap-2 rounded-full bg-orange-500 px-6 py-3.5 text-base font-extrabold text-white shadow-[0_4px_0_#c2410c] hover:bg-orange-400 active:translate-y-0.5 active:shadow-none transition-all"
+            >
+              <span>İlk Ders İçin Yaz</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          {/* Card 2: Standard Per-Lesson Rate */}
+          <div className="relative flex flex-col justify-between rounded-[30px] border-2 border-teal-500 bg-gradient-to-br from-teal-600 via-teal-600 to-emerald-700 p-7 sm:p-8 text-white shadow-[0_22px_50px_rgba(13,148,136,0.24)] transition-all duration-200 hover:-translate-y-1">
+            <div>
+              <div className="flex flex-wrap items-center gap-2.5 mb-3">
+                <span className="rounded-full bg-white/15 text-teal-50 px-3.5 py-1 text-xs sm:text-sm font-extrabold">
+                  {STANDARD_LESSON.badge}
+                </span>
+                <span className="text-sm font-bold text-teal-100">
+                  {modeLabel} · {STANDARD_LESSON.duration}
+                </span>
+              </div>
+
+              <h3 className="font-display text-2xl sm:text-3xl font-semibold leading-tight">
+                {STANDARD_LESSON.title}
+              </h3>
+              <p className="mt-2.5 text-base font-medium text-teal-100 leading-relaxed">
+                {STANDARD_LESSON.subtitle}
+              </p>
+
+              {/* Price */}
+              <div className="mt-6 pt-5 border-t-2 border-white/15">
+                <div className="flex items-baseline gap-2">
+                  <span className="font-display text-4xl sm:text-5xl font-semibold">
+                    {standardPrice.price}
+                  </span>
+                  <span className="text-base font-bold text-teal-100">/ ders</span>
+                </div>
+                <p className="mt-1.5 text-sm font-bold text-teal-100/90">
+                  {standardPrice.unitNote}
+                </p>
+              </div>
+
+              <ul className="mt-5 space-y-2.5">
+                {STANDARD_LESSON.features.map((feat) => (
+                  <li key={feat} className="flex items-start gap-2.5 text-[15px] font-semibold">
+                    <span className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-white/20 text-xs font-extrabold text-white">
+                      ✓
+                    </span>
+                    <span className="text-white">{feat}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <a
+              href={standardWhatsAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-7 block w-full text-center rounded-full bg-white text-teal-800 py-3.5 px-5 text-base font-extrabold shadow-[0_4px_0_rgba(15,23,42,0.16)] hover:bg-amber-50 active:translate-y-0.5 active:shadow-none transition-all"
+            >
+              {STANDARD_LESSON.ctaText} →
+            </a>
           </div>
         </div>
 
-        {/* 3 Concrete, Clean Package Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {LESSON_PACKAGES.map((pkg, idx) => {
-            const p = pkg.pricing[mode]
-            const waHref = buildWhatsAppUrl(
-              `Merhaba Arda Hocam, ${modeLabel} "${pkg.name}" (${p.total}) hakkında bilgi almak istiyorum.`
-            )
-            const isHighlighted = Boolean(pkg.highlighted)
-
-            return (
-              <div
-                key={pkg.id}
-                className={`relative flex flex-col justify-between rounded-[30px] p-7 sm:p-8 transition-all duration-200 hover:-translate-y-1.5 ${
-                  isHighlighted
-                    ? 'bg-gradient-to-br from-teal-600 via-teal-600 to-emerald-700 text-white border-2 border-teal-500 shadow-[0_22px_50px_rgba(13,148,136,0.26)]'
-                    : 'bg-white/90 backdrop-blur-md text-slate-900 border-2 border-slate-200/80 shadow-[0_6px_20px_rgba(15,23,42,0.03)] hover:border-teal-200 hover:bg-white'
-                }`}
-              >
-                {/* Hand-drawn arrow pointing to featured package */}
-                {isHighlighted && pkg.badge && (
-                  <div className="absolute -top-9 right-5 flex items-end gap-1 pointer-events-none select-none">
-                    <svg
-                      aria-hidden="true"
-                      viewBox="0 0 42 32"
-                      fill="none"
-                      className="h-7 w-9 text-teal-600 translate-y-1"
-                    >
-                      <path
-                        d="M36 5C23 4 12 11 9 25M9 25L4 19M9 25L15 21"
-                        stroke="currentColor"
-                        strokeWidth="2.2"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      />
-                    </svg>
-                    <span className="rounded-full bg-amber-300 text-slate-900 px-3.5 py-0.5 text-xs font-extrabold shadow-sm -translate-y-1">
-                      {pkg.badge}
-                    </span>
-                  </div>
-                )}
-
-                <div>
-                  <div className="flex items-center justify-between gap-2 mb-3">
-                    <span
-                      className={`rounded-full px-3 py-1 text-xs font-extrabold ${
-                        isHighlighted
-                          ? 'bg-white/15 text-teal-50'
-                          : idx === 0
-                            ? 'bg-slate-100 text-slate-700'
-                            : 'bg-teal-50 text-teal-800'
-                      }`}
-                    >
-                      {pkg.lessonCountLabel} · {pkg.durationPerLesson}
-                    </span>
-                    {!isHighlighted && pkg.badge && (
-                      <span className="rounded-full bg-orange-50 border border-orange-200 text-orange-700 px-3 py-1 text-xs font-extrabold">
-                        {pkg.badge}
-                      </span>
-                    )}
-                  </div>
-
-                  <h3 className="font-display text-2xl sm:text-[28px] font-semibold leading-tight mt-1">
-                    {pkg.name}
-                  </h3>
-                  <p
-                    className={`mt-1.5 text-base font-medium ${
-                      isHighlighted ? 'text-teal-100' : 'text-slate-600'
-                    }`}
-                  >
-                    {pkg.tagline}
-                  </p>
-
-                  {/* Price */}
-                  <div
-                    className={`mt-6 pb-5 border-b-2 ${
-                      isHighlighted ? 'border-white/15' : 'border-slate-100'
-                    }`}
-                  >
-                    <div className="flex flex-wrap items-baseline gap-2.5">
-                      <span className="font-display text-4xl sm:text-5xl font-semibold">
-                        {p.total}
-                      </span>
-                      {p.savingsNote && (
-                        <span
-                          className={`rounded-full px-3 py-1 text-xs font-extrabold ${
-                            isHighlighted
-                              ? 'bg-amber-300/25 text-amber-100'
-                              : 'bg-teal-50 text-teal-700'
-                          }`}
-                        >
-                          {p.savingsNote}
-                        </span>
-                      )}
-                    </div>
-                    {p.perLesson && (
-                      <div
-                        className={`mt-1 text-sm font-bold ${
-                          isHighlighted ? 'text-teal-100' : 'text-slate-500'
-                        }`}
-                      >
-                        {p.perLesson}
-                      </div>
-                    )}
-                  </div>
-
-                  {/* Concrete Features */}
-                  <ul className="mt-5 space-y-2.5">
-                    {pkg.features.map((feat) => (
-                      <li key={feat} className="flex items-start gap-2.5 text-[15.5px] font-semibold">
-                        <span
-                          className={`mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full text-xs font-extrabold ${
-                            isHighlighted
-                              ? 'bg-white/20 text-white'
-                              : 'bg-teal-50 text-teal-700'
-                          }`}
-                        >
-                          ✓
-                        </span>
-                        <span className={isHighlighted ? 'text-white' : 'text-slate-700'}>
-                          {feat}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <a
-                  href={waHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`mt-7 block w-full text-center rounded-full py-3.5 px-5 text-base font-extrabold transition-all active:translate-y-0.5 ${
-                    isHighlighted
-                      ? 'bg-white text-teal-800 shadow-[0_4px_0_rgba(15,23,42,0.16)] hover:bg-amber-50 active:shadow-none'
-                      : 'bg-slate-900 text-white shadow-[0_4px_0_#020617] hover:bg-slate-800 active:shadow-none'
-                  }`}
-                >
-                  {pkg.ctaText} →
-                </a>
-              </div>
-            )
-          })}
-        </div>
-
         {/* Clean, Warm Sınav Koçluğu Card */}
-        <div className="mt-10 rounded-[30px] border-2 border-orange-200/90 bg-gradient-to-br from-[#FFF9F2] via-white to-[#FFF3E3] p-7 sm:p-9 shadow-[0_14px_38px_rgba(249,115,22,0.08)] flex flex-col lg:flex-row lg:items-center justify-between gap-7">
+        <div className="mt-8 rounded-[30px] border-2 border-orange-200/90 bg-gradient-to-br from-[#FFF9F2] via-white to-[#FFF3E3] p-7 sm:p-9 shadow-[0_14px_38px_rgba(249,115,22,0.08)] flex flex-col lg:flex-row lg:items-center justify-between gap-7">
           <div className="max-w-2xl">
             <span className="inline-block rounded-full bg-orange-500 text-white px-3.5 py-1 text-xs font-extrabold mb-3">
               Sınav Koçluğu · YKS &amp; LGS

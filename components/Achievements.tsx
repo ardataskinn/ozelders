@@ -43,7 +43,7 @@ export default function Achievements() {
                 href="#pricing"
                 className="w-full sm:w-auto inline-flex items-center justify-center rounded-full border-2 border-white/30 bg-white/10 px-8 py-4 text-base sm:text-lg font-extrabold text-white hover:bg-white/20 transition-colors"
               >
-                Paketleri İncele
+                Ücretleri Gör
               </a>
             </div>
           </div>
