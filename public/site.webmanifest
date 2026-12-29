@@ -1,0 +1,22 @@
+{
+  "name": "Arda Taşkın | LGS & Ortaokul Birebir Özel Ders",
+  "short_name": "Arda Taşkın",
+  "description": "ODTÜ Bilgisayar Mühendisliği (YKS Türkiye 536.) Arda Taşkın'dan Online & Ankara LGS ve Ortaokul Matematik & Fen özel dersleri.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d9488",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

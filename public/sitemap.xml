@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://ardataskin.com/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ardataskin.com/og-card.png</image:loc>
+      <image:title>Arda Taşkın | LGS ve Ortaokul Birebir Özel Ders — ODTÜ Bilgisayar (YKS 536.)</image:title>
+      <image:caption>ODTÜ Bilgisayar Mühendisliği derece öğrencisi Arda Taşkın'dan online ve Ankara yüz yüze LGS, ortaokul Matematik ve Fen özel dersleri.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ardataskin.com/resmim.jpg</image:loc>
+      <image:title>Arda Taşkın — ODTÜ Bilgisayar Mühendisliği Özel Ders ve Sınav Koçu</image:title>
+    </image:image>
   </url>
 </urlset>
