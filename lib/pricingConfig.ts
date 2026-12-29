@@ -8,6 +8,28 @@ export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${CONTACT.whatsappNumber}?text=${encodeURIComponent(message)}`
 }
 
+export const FIRST_LESSON_CAMPAIGN = {
+  badge: 'İlk Ders',
+  title: 'Tanışma & Seviye Tespit Dersi',
+  subtitle:
+    'Önce bir ders yapıp seviyeyi ve ders işleyişimizi görelim. Devam etme zorunluluğu yok.',
+  duration: '50 dk',
+  pricing: {
+    online: {
+      price: '500 ₺',
+      originalPrice: '1.000 ₺',
+      isContactOnly: false,
+      note: 'İlk derse özel · Online',
+    },
+    inPerson: {
+      price: 'İletişime geçin*',
+      originalPrice: null,
+      isContactOnly: true,
+      note: '* Ankara yüz yüze ücret bilgisi için WhatsApp’tan yazabilirsiniz.',
+    },
+  },
+}
+
 export const STANDARD_LESSON = {
   badge: 'Birebir Ders',
   title: 'Birebir Özel Ders',
@@ -17,11 +39,13 @@ export const STANDARD_LESSON = {
   pricing: {
     online: {
       price: '1.000 ₺',
+      isContactOnly: false,
       unitNote: '50 dk · Canlı tahta + PDF ders notu',
     },
     inPerson: {
-      price: '1.000 ₺',
-      unitNote: '50 dk · Ankara içi ulaşım dahil',
+      price: 'İletişime geçin*',
+      isContactOnly: true,
+      unitNote: '* Ankara yüz yüze ücret bilgisi için iletişime geçebilirsiniz.',
     },
   },
   features: [
@@ -31,6 +55,9 @@ export const STANDARD_LESSON = {
   ],
   ctaText: 'Ders İçin Yaz',
 }
+
+export const ANKARA_PRICE_FOOTNOTE =
+  '* Ankara içi yüz yüze ders ücretleri konum ve programa göre değişmektedir; bilgi almak için WhatsApp’tan iletişime geçebilirsiniz.'
 
 export interface FaqItem {
   question: string
@@ -69,11 +96,11 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'Online dersler nasıl işliyor, Ankara yüz yüze nasıl oluyor?',
     answer:
-      'Online dersleri grafik tablet ve canlı tahta üzerinden yapıyoruz; çözdüğümüz tüm soru ve notlar ders sonunda PDF olarak elinde kalıyor. Okul döneminde Ankara Çankaya\'dayım ve Ankara içi yüz yüze derslerde ulaşımı kendim sağlıyorum.',
+      'Online dersleri grafik tablet ve canlı tahta üzerinden yapıyoruz; çözdüğümüz tüm soru ve notlar ders sonunda PDF olarak elinde kalıyor. Okul döneminde Ankara Çankaya\'dayım; Ankara içi yüz yüze derslerin programı ve ücreti için WhatsApp\'tan iletişime geçebilirsin.',
   },
   {
-    question: 'İptal, erteleme ve ödeme nasıl oluyor?',
+    question: 'İlk dersten sonra devam zorunlu mu? İptal ve ödeme nasıl?',
     answer:
-      'Uzun dönem taahhüt veya peşin paket zorunluluğu yok; ister haftalık düzenli, ister ihtiyacın oldukça devam edebiliriz. Ders saatini değiştirmen gerekirse uygun bir vakit önceden haber verirsen saati birlikte güncelleyebiliriz. Ödemeler ders sonrası havale/EFT ile yapılıyor.',
+      'İlk dersten sonra devam etme zorunluluğu yok; amacımız birbirimizi tanıyıp seviyeyi görmek. Ders saatini değiştirmen gerekirse uygun bir vakit önceden haber verirsen saati birlikte güncelleyebiliriz. Paket veya peşin ödeme zorunluluğu yok; ödemeler ders sonrası havale/EFT ile yapılıyor.',
   },
 ]

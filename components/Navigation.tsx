@@ -6,7 +6,7 @@ import { assetPath } from '@/lib/basePath'
 import { buildWhatsAppUrl } from '@/lib/pricingConfig'
 
 const NAV_ITEMS = [
-  { id: 'pricing', label: 'Ücret' },
+  { id: 'pricing', label: 'Ücretler' },
   { id: 'about', label: 'Hakkımda' },
   { id: 'results', label: 'Sonuçlar' },
   { id: 'projects', label: 'Projeler' },
