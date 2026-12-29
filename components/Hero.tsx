@@ -102,7 +102,7 @@ export default function Hero() {
             rel="noopener noreferrer"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border-2 border-orange-200 bg-orange-50/90 px-8 py-4 text-base sm:text-lg font-extrabold text-orange-900 shadow-[0_4px_0_#fed7aa] hover:bg-orange-100/80 active:translate-y-0.5 active:shadow-none transition-all"
           >
-            <span>İlk Ders · 500 ₺</span>
+            <span>İlk Ders · 500 ₺*</span>
             <span aria-hidden="true">→</span>
           </a>
         </div>

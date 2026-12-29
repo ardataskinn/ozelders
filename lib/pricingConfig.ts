@@ -48,11 +48,18 @@ export const STANDARD_LESSON = {
       unitNote: '* Ankara yüz yüze ücret bilgisi için iletişime geçebilirsiniz.',
     },
   },
-  features: [
-    'Konu anlatımı, soru çözümü ve yazılı hazırlığı',
-    'Çözülen tüm notlar ders sonunda PDF olarak paylaşılır',
-    'Paket veya peşin zorunluluğu yok, ödeme ders sonrası',
-  ],
+  features: {
+    online: [
+      'Konu anlatımı, soru çözümü ve yazılı hazırlığı',
+      'Çözülen tüm notlar ders sonunda PDF olarak paylaşılır',
+      'Paket veya peşin zorunluluğu yok, ödeme ders sonrası',
+    ],
+    inPerson: [
+      'Konu anlatımı, soru çözümü ve yazılı hazırlığı',
+      'Ankara içi yüz yüze birebir ders',
+      'Paket veya peşin zorunluluğu yok, ödeme ders sonrası',
+    ],
+  },
   ctaText: 'Ders İçin Yaz',
 }
 

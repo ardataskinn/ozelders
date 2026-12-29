@@ -28,7 +28,7 @@ export default function Projects() {
       link: null,
     },
     {
-      title: 'Bire bir Koçluk & Mentorluk',
+      title: 'Birebir Koçluk & Mentorluk',
       description:
         'Liseden beri alan seçimi, ders çalışma düzeni ve sınav stresi gibi konularda öğrencilerle birebir çalışıp yol arkadaşlığı yapıyorum.',
       accent: 'border-amber-100 hover:border-amber-300',
@@ -39,7 +39,7 @@ export default function Projects() {
 
   return (
     <section id="projects" className="py-16 sm:py-20 px-5 sm:px-8 bg-white scroll-mt-20">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-5xl mx-auto">
         <div className="text-center max-w-xl mx-auto mb-10">
           <span className="inline-block rounded-full bg-teal-50 border border-teal-200/80 text-teal-800 px-4 py-1 text-sm font-extrabold mb-2.5">
             Eğitim Çalışmaları

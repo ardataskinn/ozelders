@@ -7,7 +7,7 @@ export default function About() {
       id="about"
       className="py-12 sm:py-16 px-5 sm:px-8 bg-white scroll-mt-20"
     >
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-5xl mx-auto">
         <div className="relative overflow-hidden rounded-[34px] border-2 border-teal-100 bg-gradient-to-br from-[#F4FAF8] via-white to-[#FFF8F1] p-7 sm:p-11 grid md:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div className="md:col-span-7 order-2 md:order-1">
             <span className="inline-block rounded-full bg-orange-100 text-orange-800 px-3.5 py-1 text-sm font-extrabold mb-3">

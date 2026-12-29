@@ -220,7 +220,7 @@ export default function PricingSection() {
               </div>
 
               <ul className="mt-5 space-y-2.5">
-                {STANDARD_LESSON.features.map((feat) => (
+                {STANDARD_LESSON.features[mode].map((feat) => (
                   <li key={feat} className="flex items-start gap-2.5 text-[15px] font-semibold">
                     <span className="mt-0.5 flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-white/20 text-xs font-extrabold text-white">
                       ✓
